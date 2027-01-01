@@ -1,0 +1,142 @@
+词屿双解与分级学习词表 · 第 5 版
+用于自主学习和备考选词。收词范围、每日排序及例句为本应用的编辑选择，不代表考试机构发布的完整大纲。词屿双解的中英文释义、搭配、双语例句、辨析和语音示范均可离线使用。本应用与各考试主办方没有隶属关系。
+
+词表与简释
+小学 36 个主题、词屿双解的英文释义、常用搭配、例句、80 组易混词搭配、200 组用法辨析、73 个常用词的 256 组语境用法及中文说明由词屿编写与整理。本版含 12,585 个去重词书词头、971 个补充词和 132 个表达。部分单词提供第二义项。每个词书词头可查看词组搭配及完整双语例句。不同词条可共用例句。其余各册参考 ECDICT 的 zk / gk / cet4 / cet6 / ielts / toefl 分级、词频和词形，剔除普通复数、部分专名及重复拼写，补充校园、科技、社会和学术常用词。共用词目在不同阶段可能还有其他含义。原始 CSV 的 Git 标识为 0e527e22e0e0d22f012b0ed251a8dddd5891773b。
+ECDICT · Linwei
+https://github.com/skywind3000/ECDICT
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+专业八级
+OpenEtymology · TEM8.txt · CC BY-SA 4.0
+https://github.com/openetymology/OpenEtymology/blob/main/TEM8/TEM8.txt
+https://creativecommons.org/licenses/by-sa/4.0/
+依据公开 TEM8 词目筛选、重排并补充表达，形成 3,500 个进阶词，再编入 5,000 个大学阶段的巩固词。调整后的专业八级词表以相同的 CC BY-SA 4.0 许可共享。英文原词目文件的 Git 标识为 8071f1691b62d9ef95e835b581af1e8cb60d4892。
+# Data License
+
+The public word-book files in this repository (`.txt`, `.pdf`, `.epub`) are released under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+This license applies only to the public word-book files included here. The complete OpenEtymology production dictionary databases are not included and are not licensed by this repository.
+
+朗读和语音合成
+内置美音为词屿编排和合成的学习示范。采用 Kokoro-82M 模型及 af_heart、am_michael 声线，按目标义项调整读音、重音和弱读，用于词语、句子和意群示范。音素初稿使用 eSpeak NG，随后按语境修订。示范均为合成语音，听音练习中的音量波形来自实际音频。不同地区和说话人的发音可能不同。
+Kokoro-82M · hexgrad · Apache License 2.0
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+https://github.com/espeak-ng/espeak-ng
+
+本机合成使用 Kitten TTS Nano 0.8 INT8 模型和其中的一套声线数据。采用独立编写的英文处理、变读规则、停顿、断句及音量处理。模型与发音数据按片储存，供离线使用。设备需支持 WebAssembly SIMD 和 Worker。本机合成不上传输入的句子，语音文件仅在当前会话暂存。自选系统语音可能由系统提供商在线合成。
+Kitten TTS Nano 0.8 INT8 · KittenML · Apache License 2.0
+https://huggingface.co/KittenML/kitten-tts-nano-0.8-int8
+ONNX Runtime Web 1.31.1 · Microsoft · MIT
+https://github.com/microsoft/onnxruntime
+为在离线环境运行，对运行库启动代码做了静态合并，禁用自动下载，单线程运行。模型许可、运行库和第三方声明附后。
+
+美式音标
+选自 ipa-dict 的 en_US，美式发音转写，按学习者常见记号统一音素、音长和重音标记并修订部分读音。主音标对应首要义项或一种常见读法，部分词另列变读。设备朗读随已安装语音而异，可能选用不同读法。
+ipa-dict · dohliam
+https://github.com/open-dict-data/ipa-dict
+Git blob f7cdfe30714777ad3f928977586e7425881687b4
+The MIT License (MIT)
+
+Copyright (c) 2016 dohliam
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+cmudict-ipa
+https://github.com/lingz/cmudict-ipa
+The MIT License (MIT)
+
+Copyright (c) 2016 Lingliang Zhang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+CMU Pronouncing Dictionary
+https://github.com/cmusphinx/cmudict
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+This work was supported in part by funding from the Defense Advanced
+Research Projects Agency, the Office of Naval Research and the National
+Science Foundation of the United States of America, and by member
+companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
