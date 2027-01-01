@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "tea",
+  "title": "Two Cups of Tea",
+  "zh": "两杯茶",
+  "level": "A1",
+  "voice": "Aiden",
+  "prompt": [
+   "Who made the tea today?",
+   "今天是谁泡的茶？"
+  ],
+  "quiz": [
+   [
+    0,
+    "What does Dad do most mornings?",
+    "爸爸平时早上做什么？",
+    "He makes tea for two.",
+    "他给两个人泡茶。",
+    "He leaves a note.",
+    "他留一张纸条。",
+    "He sleeps late.",
+    "他睡到很晚。",
+    "Every morning tells us this is his usual routine.",
+    "Every morning 说明这是他每天的习惯。"
+   ],
+   [
+    3,
+    "Who probably made the tea today?",
+    "今天的茶最可能是谁泡的？",
+    "The person telling the story.",
+    "讲故事的人。",
+    "Dad, as usual.",
+    "还是爸爸。",
+    "A visitor.",
+    "一位客人。",
+    "The speaker gets up first. The cups are ready when Dad arrives.",
+    "讲述者先起床。爸爸走进厨房时，茶已经泡好了。"
+   ]
+  ],
+  "gap": 4,
+  "lines": [
+   {
+    "id": "mini-tea-0",
+    "en": "Every morning, Dad makes two cups of tea.",
+    "cn": "每天早上，爸爸都泡两杯茶。",
+    "target": [
+     "makes",
+     "泡，沏",
+     "prepares a drink"
+    ],
+    "gloss": {
+     "makes": [
+      "v.",
+      "泡，沏",
+      "prepares a drink"
+     ],
+     "cups": [
+      "n.",
+      "杯，用来量饮料",
+      "amounts that fill a cup"
+     ]
+    },
+    "span": [
+     1204,
+     1574
+    ],
+    "tip": [
+     "别漏掉 makes 末尾的 /ks/。这里的 s 跟在清辅音后。",
+     "Listen for /ks/ at the end of makes. The final s follows a voiceless sound."
+    ]
+   },
+   {
+    "id": "mini-tea-1",
+    "en": "One is for him, and one is for me.",
+    "cn": "一杯给他自己，一杯给我。",
+    "target": [
+     "for me",
+     "给我的",
+     "intended for me"
+    ],
+    "gloss": {
+     "one": [
+      "pron.",
+      "其中一杯",
+      "one of the two cups of tea"
+     ]
+    },
+    "span": [
+     1885,
+     0
+    ],
+    "tip": [
+     "for 连着 me 读。对比前面的 him，听听重音落在哪里。",
+     "Listen for the contrast between him and me. The word for leads into each one."
+    ],
+    "pair": [
+     "mini-letter-5",
+     "for fun",
+     19
+    ]
+   },
+   {
+    "id": "mini-tea-2",
+    "en": "Today I get up early.",
+    "cn": "今天我起得很早。",
+    "target": [
+     "get up",
+     "起床",
+     "leave bed after waking up"
+    ],
+    "gloss": {
+     "early": [
+      "adv.",
+      "早，提前",
+      "before the usual time"
+     ]
+    },
+    "span": [
+     891,
+     1178
+    ],
+    "tip": [
+     "get 末尾的 t 和 up 开头的元音挨得很近。连起来跟读。",
+     "The t at the end of get meets the vowel in up. Say both words in one breath."
+    ],
+    "pair": [
+     "mini-rain-1",
+     "pick up",
+     2
+    ]
+   },
+   {
+    "id": "mini-tea-3",
+    "en": "When Dad comes into the kitchen, he finds two cups and a little note.",
+    "cn": "爸爸走进厨房时，看见两杯茶和一张小纸条。",
+    "target": [
+     "a little note",
+     "一张小纸条",
+     "a short written message"
+    ],
+    "gloss": {
+     "when": [
+      "conj.",
+      "当……时",
+      "at the time that"
+     ],
+     "little": [
+      "adj.",
+      "小的",
+      "small in size"
+     ],
+     "note": [
+      "n.",
+      "短笺，便条",
+      "a short written message"
+     ]
+    },
+    "span": [
+     3246,
+     0
+    ],
+    "tip": [
+     "这里的 a 是冠词，轻读 /ə/。把 a little note 当成一组来听。",
+     "The article a is a short /ə/. Listen for a little note as a group."
+    ],
+    "pair": [
+     "mini-crow-2",
+     "a little higher",
+     81
+    ]
+   },
+   {
+    "id": "mini-tea-4",
+    "en": "It says, “You can sleep in tomorrow, too.”",
+    "cn": "纸条上写着：“明天你也可以睡个懒觉。”",
+    "target": [
+     "sleep in",
+     "睡懒觉",
+     "sleep later than usual"
+    ],
+    "gloss": {
+     "it": [
+      "pron.",
+      "这里指纸条",
+      "the note Dad finds"
+     ],
+     "says": [
+      "v.",
+      "写着",
+      "has these words written on it"
+     ],
+     "too": [
+      "adv.",
+      "也",
+      "as well"
+     ]
+    },
+    "span": [
+     1022,
+     1476
+    ],
+    "tip": [
+     "sleep in 是比平时晚起。in 跟着 sleep 读，后面的 tomorrow 说的是时间。",
+     "Sleep in means to wake up later than usual. Tomorrow says when."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rain",
+  "title": "The Red Umbrella",
+  "zh": "红雨伞",
+  "level": "A2",
+  "voice": "Ryan",
+  "prompt": [
+   "Listen for a clue on the umbrella.",
+   "听听伞上有什么线索。"
+  ],
+  "quiz": [
+   [
+    2,
+    "What makes the speaker turn back?",
+    "是什么让讲述者往回走？",
+    "A name on the umbrella.",
+    "伞上写着一个名字。",
+    "A call from the bakery.",
+    "面包店打来的电话。",
+    "A broken handle.",
+    "坏掉的伞柄。",
+    "A child’s name is the first sign that something is wrong.",
+    "伞柄上的孩子姓名让人意识到可能拿错了伞。"
+   ],
+   [
+    4,
+    "Why was it easy to mix up the umbrellas?",
+    "为什么容易拿错伞？",
+    "Both were red.",
+    "两把都是红色。",
+    "Both had the same name.",
+    "两把伞的名字相同。",
+    "It was too dark to see.",
+    "太暗了，看不清。",
+    "Mine refers to the speaker’s umbrella. Too links its color to the girl’s.",
+    "Mine 指讲述者自己的伞。too 说明它跟女孩的伞颜色相同。"
+   ]
+  ],
+  "gap": 1,
+  "lines": [
+   {
+    "id": "mini-rain-0",
+    "en": "It starts to rain just as I leave the bakery.",
+    "cn": "我刚离开面包店就下起了雨。",
+    "target": [
+     "just as",
+     "正当……时",
+     "at the very moment that"
+    ],
+    "gloss": {
+     "rain": [
+      "v.",
+      "下雨",
+      "for drops of water to fall from the sky"
+     ],
+     "just": [
+      "adv.",
+      "恰好",
+      "exactly at that moment"
+     ],
+     "as": [
+      "conj.",
+      "在……的时候",
+      "at the time when"
+     ]
+    },
+    "span": [
+     1344,
+     1771
+    ],
+    "tip": [
+     "just as 把两件同时发生的事连在一起。听听 as 后面紧跟的 I。",
+     "Just as connects events that happen together. Listen for I immediately after as."
+    ]
+   },
+   {
+    "id": "mini-rain-1",
+    "en": "I pick up a red umbrella by the door.",
+    "cn": "我拿起门边的一把红伞。",
+    "target": [
+     "pick up",
+     "拿起",
+     "take something in your hand and lift it"
+    ],
+    "gloss": {
+     "pick": [
+      "v.",
+      "拿，捡（与 up 连用）",
+      "with “up”, take something in your hand and lift it"
+     ],
+     "by": [
+      "prep.",
+      "在……旁边",
+      "next to or near"
+     ]
+    },
+    "span": [
+     347,
+     761
+    ],
+    "tip": [
+     "pick 末尾的 /k/ 直接连到 up。先慢听，再用原速跟读。",
+     "The /k/ at the end of pick leads straight into up. Try it slowly, then at full speed."
+    ],
+    "pair": [
+     "mini-tea-2",
+     "get up",
+     8
+    ]
+   },
+   {
+    "id": "mini-rain-2",
+    "en": "Halfway home, I notice a child’s name on the handle.",
+    "cn": "回家走到半路，我发现伞柄上有个孩子的名字。",
+    "target": [
+     "handle",
+     "把手，伞柄",
+     "the part you hold"
+    ],
+    "gloss": {
+     "home": [
+      "adv.",
+      "往家走",
+      "towards the place where I live"
+     ],
+     "handle": [
+      "n.",
+      "伞柄",
+      "the part of the umbrella you hold"
+     ]
+    },
+    "span": [
+     3848,
+     0
+    ],
+    "tip": [
+     "handle 的重音在前。结尾的 le 很短，听起来像一个轻轻的 /l/。",
+     "Stress the first part of handle. Its last syllable ends in a light /l/ sound."
+    ]
+   },
+   {
+    "id": "mini-rain-3",
+    "en": "Back at the bakery, a little girl is waiting with my umbrella.",
+    "cn": "回到面包店时，一个小女孩正拿着我的伞等我。",
+    "target": [
+     "waiting",
+     "等待",
+     "staying until someone comes"
+    ],
+    "gloss": {
+     "back": [
+      "adv.",
+      "回到原处",
+      "in the earlier place again"
+     ],
+     "with": [
+      "prep.",
+      "拿着，带着",
+      "holding or carrying"
+     ]
+    },
+    "span": [
+     2496,
+     2825
+    ],
+    "tip": [
+     "waiting 里 ai 读 /eɪ/，结尾是 /ŋ/。跟读时别另加一个 /g/。",
+     "In waiting, ai sounds like /eɪ/. Finish with /ŋ/ and leave out a separate /g/."
+    ],
+    "pair": [
+     "mini-tea-3",
+     "a little note",
+     55
+    ]
+   },
+   {
+    "id": "mini-rain-4",
+    "en": "Mine is red, too.",
+    "cn": "我的伞也是红色的。",
+    "target": [
+     "Mine",
+     "我的那把伞",
+     "the one that belongs to me"
+    ],
+    "gloss": {
+     "mine": [
+      "pron.",
+      "我的那把伞",
+      "the umbrella that belongs to me"
+     ]
+    },
+    "span": [
+     0,
+     456
+    ],
+    "tip": [
+     "Mine 指我的那把伞。留意这句如何省去前文已经说过的 umbrella。",
+     "Mine stands for my umbrella. Listen for how one word takes the place of two."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "train",
+  "title": "One More Stop",
+  "zh": "再坐一站",
+  "level": "A2+",
+  "voice": "Aiden",
+  "prompt": [
+   "Why does the speaker stay on the train?",
+   "讲述者为什么留在车上？"
+  ],
+  "quiz": [
+   [
+    1,
+    "How does the woman respond to the music?",
+    "听到音乐后，女士做了什么？",
+    "She stops reading.",
+    "她停下阅读。",
+    "She moves to another seat.",
+    "她换了座位。",
+    "She starts singing.",
+    "她跟着唱了起来。",
+    "She sets her newspaper aside so she can listen.",
+    "她放下报纸，专心听音乐。"
+   ],
+   [
+    4,
+    "Why does the speaker miss the stop?",
+    "讲述者为什么坐过了站？",
+    "To hear the rest of the song.",
+    "为了听完整首曲子。",
+    "To find a seat.",
+    "为了找个座位。",
+    "The doors never open.",
+    "车门没开。",
+    "The speaker sees the station and chooses to stay.",
+    "讲述者看到了自己的车站，还是选择留下来。"
+   ]
+  ],
+  "gap": 2,
+  "lines": [
+   {
+    "id": "mini-train-0",
+    "en": "The train was almost empty when a man began to play the violin.",
+    "cn": "一位男士开始拉小提琴时，车厢里几乎没人。",
+    "target": [
+     "almost empty",
+     "几乎空无一人",
+     "with very few people inside"
+    ],
+    "gloss": {
+     "play": [
+      "v.",
+      "拉，演奏",
+      "make music on an instrument"
+     ]
+    },
+    "span": [
+     702,
+     1464
+    ],
+    "tip": [
+     "almost empty 的两个词都把重音放在前面。跟着这两个重音读。",
+     "Almost and empty both have first-syllable stress. Follow the two strong beats."
+    ]
+   },
+   {
+    "id": "mini-train-1",
+    "en": "At the next stop, a woman put down her newspaper to listen.",
+    "cn": "到了下一站，一位女士放下报纸，听了起来。",
+    "target": [
+     "put down",
+     "放下",
+     "stop holding something and set it somewhere"
+    ],
+    "gloss": {
+     "stop": [
+      "n.",
+      "停靠站",
+      "a place where the train stops for passengers"
+     ],
+     "her": [
+      "det.",
+      "她的",
+      "belonging to the woman on the train"
+     ]
+    },
+    "span": [
+     1476,
+     1935
+    ],
+    "tip": [
+     "put down 在这里是放下报纸。听听说话人如何把动作和物品接起来。",
+     "Put down describes what she does with the newspaper. Hear the action lead into the object."
+    ]
+   },
+   {
+    "id": "mini-train-2",
+    "en": "I looked out the window and saw my station.",
+    "cn": "我望向窗外，看见自己到站了。",
+    "target": [
+     "looked out",
+     "向外看",
+     "turned to see what was outside"
+    ],
+    "gloss": {
+     "station": [
+      "n.",
+      "火车站",
+      "a place where trains arrive and leave"
+     ]
+    },
+    "span": [
+     219,
+     637
+    ],
+    "tip": [
+     "looked 的 ed 读 /t/，和 out 连起来。注意整组只有两个音节。",
+     "The ed in looked sounds like /t/ and leads into out. Count just two syllables."
+    ],
+    "pair": [
+     "mini-garden-1",
+     "tucked inside",
+     35
+    ]
+   },
+   {
+    "id": "mini-train-3",
+    "en": "The doors opened and closed.",
+    "cn": "车门开了，又关上了。",
+    "target": [
+     "closed",
+     "关上了",
+     "shut"
+    ],
+    "gloss": {
+     "closed": [
+      "v.",
+      "合上，关上",
+      "moved into a shut position"
+     ]
+    },
+    "span": [
+     1267,
+     0
+    ],
+    "tip": [
+     "closed 末尾是 /zd/。跟读时保持一个音节。",
+     "Closed ends in /zd/. Keep it to one syllable."
+    ]
+   },
+   {
+    "id": "mini-train-4",
+    "en": "I wanted to hear the end of the song.",
+    "cn": "我想把这首曲子听完。",
+    "target": [
+     "the end of",
+     "……的结尾",
+     "the last part of something"
+    ],
+    "gloss": {
+     "end": [
+      "n.",
+      "结尾",
+      "the final part of the song"
+     ]
+    },
+    "span": [
+     741,
+     1118
+    ],
+    "tip": [
+     "把 the end of 连起来读，重点听 end。它后面还有一组 the song。",
+     "Listen for end between two lighter words, then for the final group the song."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "garden",
+  "title": "The Library Garden",
+  "zh": "图书馆的小花园",
+  "level": "B1",
+  "voice": "Ryan",
+  "prompt": [
+   "What was inside the book?",
+   "书里夹着什么？"
+  ],
+  "quiz": [
+   [
+    1,
+    "Where did the seeds come from?",
+    "种子是在哪里发现的？",
+    "Inside a book.",
+    "一本书里。",
+    "Under the steps.",
+    "台阶下。",
+    "In a flower shop.",
+    "花店里。",
+    "The packet was between the pages of a gardening book.",
+    "那包种子夹在一本园艺书的书页间。"
+   ],
+   [
+    2,
+    "Why were the sunflowers a surprise?",
+    "长出向日葵为什么让人意外？",
+    "The packet did not identify the seeds.",
+    "包装上没写种子名称。",
+    "Someone moved the seeds.",
+    "有人把种子移走了。",
+    "The instructions were wrong.",
+    "说明写错了。",
+    "The instructions were there, but the name was missing. Here read rhymes with red.",
+    "包装上有说明，却没写名称。这里的 read 和 red 同音。"
+   ]
+  ],
+  "gap": 0,
+  "lines": [
+   {
+    "id": "mini-garden-0",
+    "en": "I used to read in the library every afternoon.",
+    "cn": "我以前每天下午都在图书馆看书。",
+    "target": [
+     "used to",
+     "过去常常",
+     "describes a habit in the past"
+    ],
+    "gloss": {
+     "used": [
+      "v.",
+      "过去常常（与 to 连用）",
+      "with “to”, describes a past habit"
+     ],
+     "read": [
+      "v.",
+      "读，阅读（动词原形）",
+      "look at written words and understand them",
+      "riːd",
+      "read"
+     ]
+    },
+    "span": [
+     291,
+     705
+    ],
+    "tip": [
+     "used to 后面接动词原形。这里 read 读 /riːd/，表示过去常做的事。",
+     "Used to takes the base form. Read sounds like /riːd/ in this past habit."
+    ],
+    "pair": [
+     "mini-garden-2",
+     "I read the instructions twice",
+     0
+    ]
+   },
+   {
+    "id": "mini-garden-1",
+    "en": "One day, I found a packet of seeds tucked inside a gardening book.",
+    "cn": "有一天，我发现一本园艺书里夹着一包种子。",
+    "target": [
+     "tucked inside",
+     "塞在里面",
+     "put neatly or safely inside"
+    ],
+    "gloss": {
+     "packet": [
+      "n.",
+      "小包装袋",
+      "a small paper bag containing the seeds"
+     ],
+     "seeds": [
+      "n.",
+      "种子",
+      "the small parts of plants from which new plants grow"
+     ]
+    },
+    "span": [
+     2924,
+     3756
+    ],
+    "tip": [
+     "tucked 的 ed 读 /t/，直接接 inside 的元音。种子包就夹在书里。",
+     "The ed in tucked sounds like /t/ and runs into the vowel in inside."
+    ],
+    "pair": [
+     "mini-train-2",
+     "looked out",
+     2
+    ]
+   },
+   {
+    "id": "mini-garden-2",
+    "en": "I read the instructions twice, but there was no name on the packet.",
+    "cn": "我把说明读了两遍，包装上却没有标明植物的名字。",
+    "target": [
+     "read",
+     "读过，读了",
+     "looked at and understood written words in the past"
+    ],
+    "gloss": {
+     "read": [
+      "v.",
+      "读了（过去式）",
+      "looked at and understood the instructions in the past",
+      "red",
+      "read|alt"
+     ],
+     "there": [
+      "adv.",
+      "表示存在（这里与 was no 连用）",
+      "used with “was no” to say something was absent"
+     ],
+     "twice": [
+      "adv.",
+      "两次",
+      "two times"
+     ]
+    },
+    "span": [
+     323,
+     564
+    ],
+    "tip": [
+     "这是已经读过两遍，read 读 /red/。和第一句 used to read 对照听。",
+     "The reading happened twice, so read sounds like /red/. Compare used to read in line one."
+    ],
+    "pair": [
+     "mini-garden-0",
+     "I used to read",
+     0
+    ]
+   },
+   {
+    "id": "mini-garden-3",
+    "en": "The librarian helped me plant them by the front steps.",
+    "cn": "图书管理员帮我把种子种在了正门台阶旁。",
+    "target": [
+     "front steps",
+     "门前的台阶",
+     "the steps at the main entrance"
+    ],
+    "gloss": {
+     "plant": [
+      "v.",
+      "种下，播种",
+      "put seeds into the ground so they will grow"
+     ],
+     "them": [
+      "pron.",
+      "这里指种子",
+      "the seeds found inside the book"
+     ],
+     "steps": [
+      "n.",
+      "台阶",
+      "stairs leading up to the library entrance"
+     ]
+    },
+    "span": [
+     2299,
+     0
+    ],
+    "tip": [
+     "steps 是几级台阶。末尾的 /ps/ 也要听见，别加额外的元音。",
+     "Listen for the /ps/ at the end of steps. Keep the two sounds together."
+    ]
+   },
+   {
+    "id": "mini-garden-4",
+    "en": "By July, the sunflowers were taller than both of us.",
+    "cn": "到了七月，向日葵长得比我俩都高了。",
+    "target": [
+     "taller than",
+     "比……更高",
+     "greater in height than"
+    ],
+    "gloss": {
+     "by": [
+      "prep.",
+      "到……的时候",
+      "no later than the time mentioned"
+     ],
+     "taller": [
+      "adj.",
+      "更高的",
+      "greater in height"
+     ]
+    },
+    "span": [
+     2400,
+     3052
+    ],
+    "tip": [
+     "taller 承担比较的重音，than 轻轻接到 both of us。",
+     "Taller carries the comparison. Let than lead into both of us."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "map",
+  "title": "The Missing Island",
+  "zh": "消失的小岛",
+  "level": "B1+",
+  "voice": "Aiden",
+  "prompt": [
+   "Why does the fisherman point at his watch?",
+   "渔民为什么指手表？"
+  ],
+  "quiz": [
+   [
+    4,
+    "When could they see the island?",
+    "他们什么时候看见了小岛？",
+    "At low tide.",
+    "退潮时。",
+    "Before sunrise.",
+    "日出前。",
+    "As the sea rose.",
+    "海水上涨时。",
+    "When the tide goes out, more of the shore is visible.",
+    "潮水退去，更多陆地露出来了。"
+   ],
+   [
+    3,
+    "What is the fisherman suggesting?",
+    "渔民在暗示什么？",
+    "Wait for the water level to change.",
+    "等水位发生变化。",
+    "Buy a newer map.",
+    "买张新地图。",
+    "Go to a different beach.",
+    "去另一片海滩。",
+    "He points to the time, not to a different place on the map.",
+    "他指了指手表，暗示问题在时间上。"
+   ]
+  ],
+  "gap": 0,
+  "lines": [
+   {
+    "id": "mini-map-0",
+    "en": "Our map showed a tiny island just off the coast.",
+    "cn": "地图上，离岸不远处有一座小岛。",
+    "target": [
+     "off the coast",
+     "在近海，离海岸不远",
+     "in the sea near the shore"
+    ],
+    "gloss": {
+     "showed": [
+      "v.",
+      "标示出",
+      "marked the position of something on a map"
+     ],
+     "off": [
+      "prep.",
+      "离……不远的海面上",
+      "in the sea a short distance from the coast"
+     ]
+    },
+    "span": [
+     3049,
+     0
+    ],
+    "tip": [
+     "off the coast 表示离岸不远。先听 off 和 coast，中间的 the 很短。",
+     "Off the coast means near the shore, out at sea. Listen for the short the between off and coast."
+    ]
+   },
+   {
+    "id": "mini-map-1",
+    "en": "We spent the whole morning looking for it through our binoculars.",
+    "cn": "整个上午，我们都在用望远镜寻找它。",
+    "target": [
+     "binoculars",
+     "双筒望远镜",
+     "a tool you hold up to both eyes to see distant things"
+    ],
+    "gloss": {
+     "spent": [
+      "v.",
+      "花费（时间）",
+      "used a period of time doing something"
+     ],
+     "looking": [
+      "v.",
+      "找，寻找（与 for 连用）",
+      "with “for”, trying to find"
+     ],
+     "through": [
+      "prep.",
+      "通过，借助",
+      "by looking into a pair of lenses"
+     ],
+     "binoculars": [
+      "n.",
+      "双筒望远镜",
+      "a pair of lenses that make distant things look closer"
+     ]
+    },
+    "span": [
+     2299,
+     0
+    ],
+    "tip": [
+     "binoculars 的主重音在第二个音节。拆开慢听后，把整个词说一遍。",
+     "Binoculars has its main stress on the second syllable. Slow it down, then say the whole word."
+    ]
+   },
+   {
+    "id": "mini-map-2",
+    "en": "Over lunch, a fisherman asked why we were staring at the water.",
+    "cn": "吃午饭时，一位渔民问我们为什么一直盯着水面。",
+    "target": [
+     "staring at",
+     "盯着看",
+     "looking at something for a long time"
+    ],
+    "gloss": {
+     "over": [
+      "prep.",
+      "在……期间",
+      "while having a meal"
+     ]
+    },
+    "span": [
+     3080,
+     3719
+    ],
+    "tip": [
+     "stare at 表示一直盯着看。把 staring at 连到后面的 the water。",
+     "Stare at means to look steadily. Carry staring at straight into the water."
+    ]
+   },
+   {
+    "id": "mini-map-3",
+    "en": "Instead of pointing out a mistake on the map, he pointed to his watch.",
+    "cn": "他没有指出地图有错，而是指了指自己的手表。",
+    "target": [
+     "pointing out",
+     "指出",
+     "drawing attention to something"
+    ],
+    "gloss": {
+     "pointing": [
+      "v.",
+      "指出（与 out 连用）",
+      "with “out”, drawing attention to something"
+     ],
+     "pointed": [
+      "v.",
+      "指向",
+      "showed where something was with a finger"
+     ],
+     "watch": [
+      "n.",
+      "手表",
+      "a small clock worn on the wrist"
+     ]
+    },
+    "span": [
+     665,
+     1178
+    ],
+    "tip": [
+     "pointing out 是指出问题。下半句的 pointed to 是用手指向。注意两个介词。",
+     "Pointing out introduces a mistake. Pointed to shows where he directed their attention."
+    ]
+   },
+   {
+    "id": "mini-map-4",
+    "en": "When the tide went out, the island appeared.",
+    "cn": "退潮时，小岛露出了水面。",
+    "target": [
+     "went out",
+     "退去，落潮",
+     "moved away from the shore"
+    ],
+    "gloss": {
+     "went": [
+      "v.",
+      "退去（与 out 连用）",
+      "with “out”, moved away from the shore"
+     ],
+     "appeared": [
+      "v.",
+      "显现出来",
+      "became visible"
+     ]
+    },
+    "span": [
+     726,
+     1220
+    ],
+    "tip": [
+     "潮水退去时用 went out。听听两个词交界处的 /t/。",
+     "The tide went out means the water moved away from the shore. Listen where went meets out."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "letter",
+  "title": "A Letter from Home",
+  "zh": "寄给未来的信",
+  "level": "B2",
+  "voice": "Ryan",
+  "prompt": [
+   "What did the younger writer want to know?",
+   "年少时的写信人想知道什么？"
+  ],
+  "quiz": [
+   [
+    2,
+    "Who made sure the letter reached the writer?",
+    "是谁设法把信送到写信人手中的？",
+    "A former teacher.",
+    "以前的老师。",
+    "A new neighbor.",
+    "新邻居。",
+    "The previous tenant.",
+    "上一位房客。",
+    "The teacher kept the letter for years and found the writer again.",
+    "老师一直保存着这封信，后来又找到了当年的学生。"
+   ],
+   [
+    5,
+    "What mattered to the younger writer?",
+    "年少的写信人在意什么？",
+    "Still enjoying a hobby.",
+    "是否还在享受一项爱好。",
+    "Owning a large apartment.",
+    "能不能拥有大公寓。",
+    "Becoming a famous artist.",
+    "能不能成为著名画家。",
+    "The question is about drawing simply for pleasure.",
+    "信里问的是，现在是否还单纯为了快乐而画画。"
+   ]
+  ],
+  "gap": 1,
+  "lines": [
+   {
+    "id": "mini-letter-0",
+    "en": "On the day I moved into my first apartment, an envelope arrived in my own handwriting.",
+    "cn": "搬进第一间公寓的那天，我收到一个信封，上面是我自己的笔迹。",
+    "target": [
+     "in my own handwriting",
+     "用我自己的笔迹写的",
+     "written in my own style of writing"
+    ],
+    "gloss": {
+     "moved": [
+      "v.",
+      "搬进，迁入",
+      "went to live in a new home"
+     ],
+     "own": [
+      "adj.",
+      "自己的",
+      "belonging to the writer personally"
+     ]
+    },
+    "span": [
+     4153,
+     0
+    ],
+    "tip": [
+     "own 强调信封上是自己的笔迹。先听这一整组，再回到句首。",
+     "Own draws attention to whose writing it is. Hear this group, then replay the full sentence."
+    ]
+   },
+   {
+    "id": "mini-letter-1",
+    "en": "I had addressed it ten years earlier, as part of a school project.",
+    "cn": "十年前，为了完成学校的一项作业，我在信封上写下了收件人。",
+    "target": [
+     "as part of",
+     "作为……的一部分",
+     "as one element of something larger"
+    ],
+    "gloss": {
+     "had": [
+      "aux.",
+      "与过去分词连用，表示更早发生",
+      "marks an action completed before another past event"
+     ],
+     "addressed": [
+      "v.",
+      "写下收信人姓名和地址",
+      "wrote the name and address of the recipient on the envelope"
+     ],
+     "earlier": [
+      "adv.",
+      "以前，更早",
+      "before the envelope arrived"
+     ]
+    },
+    "span": [
+     2520,
+     3112
+    ],
+    "tip": [
+     "as part of 给出写信的背景。重点听 part，轻轻带过 as 和 of。",
+     "As part of explains why the letter was written. Keep part prominent and as and of light."
+    ]
+   },
+   {
+    "id": "mini-letter-2",
+    "en": "My teacher had kept the letter and tracked me down.",
+    "cn": "老师一直保存着这封信，后来辗转找到了我。",
+    "target": [
+     "tracked me down",
+     "辗转找到了我",
+     "found me after searching"
+    ],
+    "gloss": {
+     "had": [
+      "aux.",
+      "构成过去完成时",
+      "marks an action before another past event"
+     ],
+     "kept": [
+      "v.",
+      "保管，保存",
+      "held on to the letter for a period of time"
+     ],
+     "tracked": [
+      "v.",
+      "追查到（与 down 连用）",
+      "with “down”, found a person after looking for them"
+     ]
+    },
+    "span": [
+     2024,
+     0
+    ],
+    "tip": [
+     "tracked 的 ed 读 /t/。me 放在 tracked 和 down 中间。",
+     "The ed in tracked sounds like /t/. Notice where me comes between tracked and down."
+    ],
+    "pair": [
+     "mini-train-2",
+     "looked out",
+     2
+    ]
+   },
+   {
+    "id": "mini-letter-3",
+    "en": "I expected a list of ambitious plans.",
+    "cn": "我以为里面会是一长串雄心勃勃的计划。",
+    "target": [
+     "ambitious",
+     "志向远大的",
+     "requiring a great deal of effort to achieve"
+    ],
+    "gloss": {
+     "ambitious": [
+      "adj.",
+      "有雄心的，难度大的",
+      "requiring a great deal of effort to achieve"
+     ]
+    },
+    "span": [
+     1522,
+     2062
+    ],
+    "tip": [
+     "ambitious 的主重音在第二个音节，结尾 tious 读 /ʃəs/。",
+     "Ambitious has second-syllable stress. The ending tious sounds like /ʃəs/."
+    ]
+   },
+   {
+    "id": "mini-letter-4",
+    "en": "Instead, my younger self had asked just one question.",
+    "cn": "然而，年少的我只问了一个问题。",
+    "target": [
+     "my younger self",
+     "年少时的我",
+     "the person I was when I was younger"
+    ],
+    "gloss": {
+     "younger": [
+      "adj.",
+      "年纪更小的",
+      "at an earlier age"
+     ],
+     "self": [
+      "n.",
+      "自己，某个时期的自己",
+      "the person I was at a particular time"
+     ],
+     "just": [
+      "adv.",
+      "仅仅",
+      "only"
+     ]
+    },
+    "span": [
+     880,
+     2100
+    ],
+    "tip": [
+     "younger self 是以前的自己。注意 younger 和 self 连在一起表示一个人。",
+     "Younger self means the person you were in the past. Hear those words together."
+    ]
+   },
+   {
+    "id": "mini-letter-5",
+    "en": "“Do you still draw for fun?”",
+    "cn": "“你还会为了开心而画画吗？”",
+    "target": [
+     "for fun",
+     "为了好玩",
+     "for the pleasure of doing it"
+    ],
+    "gloss": {
+     "do": [
+      "aux.",
+      "帮助构成一般疑问句",
+      "used here to form a question"
+     ],
+     "draw": [
+      "v.",
+      "画画",
+      "make a picture with a pen or pencil"
+     ]
+    },
+    "span": [
+     1229,
+     0
+    ],
+    "tip": [
+     "for fun 表示图个开心。听听最后一个词怎么收住整句问话。",
+     "For fun means for enjoyment. Hear how the last word shapes the question."
+    ],
+    "pair": [
+     "mini-tea-1",
+     "for me",
+     27
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crow",
+  "title": "The Crow and the Pitcher",
+  "zh": "乌鸦喝水",
+  "level": "B2+",
+  "voice": "Aiden",
+  "prompt": [
+   "What changes with each pebble?",
+   "每投一颗小石子，什么发生了变化？"
+  ],
+  "quiz": [
+   [
+    0,
+    "Why could the crow not drink at first?",
+    "乌鸦一开始为什么喝不到水？",
+    "The water was too low.",
+    "水位太低。",
+    "The pitcher was empty.",
+    "罐子是空的。",
+    "Her beak was injured.",
+    "它的喙受伤了。",
+    "There was some water, but her beak could not reach it.",
+    "罐子里有水，但它的喙够不着。"
+   ],
+   [
+    2,
+    "How did the pebbles help?",
+    "小石子是怎么帮上忙的？",
+    "They raised the water level.",
+    "它们使水位上升。",
+    "They broke the pitcher.",
+    "它们砸破了罐子。",
+    "They made the bird taller.",
+    "它们让乌鸦站得更高。",
+    "With each pebble the water rose. The bird could finally reach it.",
+    "每投一颗石子，水面就升高一点，乌鸦终于够得着了。"
+   ]
+  ],
+  "gap": 1,
+  "lines": [
+   {
+    "id": "mini-crow-0",
+    "en": "A thirsty Crow found a Pitcher with some water in it, but so little was there that, try as she might, she could not reach it with her beak, and it seemed as though she would die of thirst within sight of the remedy.",
+    "cn": "一只口渴的乌鸦发现了一只盛着水的罐子。可水太少了，它怎么努力也够不着。眼看救命的水就在面前，它却好像要渴死了。",
+    "target": [
+     "try as she might",
+     "无论她怎么努力",
+     "no matter how hard she tried"
+    ],
+    "gloss": {
+     "pitcher": [
+      "n.",
+      "有嘴的水罐",
+      "a container with a handle and a lip for pouring liquids"
+     ],
+     "so": [
+      "adv.",
+      "如此，这么",
+      "to such a degree"
+     ],
+     "little": [
+      "pron.",
+      "很少的水",
+      "a very small amount of water"
+     ],
+     "try": [
+      "v.",
+      "尽力，设法",
+      "make an effort to do something"
+     ],
+     "as": [
+      "conj.",
+      "虽，尽管",
+      "although, in the phrase “try as she might”"
+     ],
+     "reach": [
+      "v.",
+      "够得着",
+      "be able to touch something by stretching"
+     ],
+     "remedy": [
+      "n.",
+      "解困的办法，这里指水",
+      "what would relieve the crow’s thirst"
+     ],
+     "sight": [
+      "n.",
+      "视野",
+      "the area that can be seen"
+     ],
+     "would": [
+      "aux.",
+      "将会（过去看将来）",
+      "indicates what was likely to happen next"
+     ]
+    },
+    "span": [
+     4896,
+     6236
+    ],
+    "tip": [
+     "try as she might 表示尽管她竭尽全力。听完这组短语，等后面的结果。",
+     "Try as she might means even though she tried very hard. Listen for the outcome after it."
+    ]
+   },
+   {
+    "id": "mini-crow-1",
+    "en": "At last she hit upon a clever plan.",
+    "cn": "终于，它想出了一个妙计。",
+    "target": [
+     "hit upon",
+     "忽然想到",
+     "suddenly thought of"
+    ],
+    "gloss": {
+     "last": [
+      "adv.",
+      "终于（与 at 连用）",
+      "after a long wait or effort"
+     ],
+     "hit": [
+      "v.",
+      "突然想到（与 upon 连用）",
+      "suddenly thought of something"
+     ]
+    },
+    "span": [
+     930,
+     1436
+    ],
+    "tip": [
+     "hit upon 表示忽然想到。把 upon 的第二个音节读清楚。",
+     "Hit upon means to think of something suddenly. Stress the second syllable of upon."
+    ]
+   },
+   {
+    "id": "mini-crow-2",
+    "en": "She began dropping pebbles into the Pitcher, and with each pebble the water rose a little higher until at last it reached the brim, and the knowing bird was enabled to quench her thirst.",
+    "cn": "它开始往罐子里投小石子。每投一颗，水面就上升一点，最后水涨到了罐口，这只聪明的鸟终于喝到水，解了渴。",
+    "target": [
+     "a little higher",
+     "再高一点",
+     "slightly further up"
+    ],
+    "gloss": {
+     "pitcher": [
+      "n.",
+      "有嘴的水罐",
+      "a container for holding and pouring water"
+     ],
+     "dropping": [
+      "v.",
+      "使落下，投进",
+      "letting objects fall into the water"
+     ],
+     "rose": [
+      "v.",
+      "上升（rise 的过去式）",
+      "moved to a higher level"
+     ],
+     "higher": [
+      "adv.",
+      "更高",
+      "to a greater height"
+     ],
+     "reached": [
+      "v.",
+      "到达",
+      "came up to a particular level"
+     ],
+     "brim": [
+      "n.",
+      "水罐的上沿",
+      "the top edge of a container"
+     ],
+     "knowing": [
+      "adj.",
+      "机灵的，聪慧的",
+      "clever and aware of what to do"
+     ],
+     "enabled": [
+      "v.",
+      "使能够",
+      "made an action possible"
+     ],
+     "quench": [
+      "v.",
+      "解渴",
+      "satisfy thirst by drinking"
+     ]
+    },
+    "span": [
+     4487,
+     5250
+    ],
+    "tip": [
+     "a little 修饰 higher，表示高了一点。把冠词 a 轻读成 /ə/。",
+     "A little tells you how much higher. Keep the article a short, like /ə/."
+    ],
+    "pair": [
+     "mini-tea-3",
+     "a little note",
+     55
+    ]
+   },
+   {
+    "id": "mini-crow-3",
+    "en": "Necessity is the mother of invention.",
+    "cn": "需要是发明之母。",
+    "target": [
+     "Necessity",
+     "需要，迫切的需求",
+     "a situation in which something is needed"
+    ],
+    "gloss": {
+     "mother": [
+      "n.",
+      "根源，起因",
+      "the cause or origin of something"
+     ],
+     "necessity": [
+      "n.",
+      "迫切需要",
+      "a need that makes people find a solution"
+     ]
+    },
+    "span": [
+     0,
+     862
+    ],
+    "tip": [
+     "Necessity 的重音在第二个音节。听完这个词，再整句复述寓意。",
+     "Necessity has second-syllable stress. Repeat the full saying after listening to the word."
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,3301 @@
+{
+ "book": "oz",
+ "index": 0,
+ "actors": {
+  "N": "Aiden"
+ },
+ "parts": [
+  [
+   "oz-00",
+   0,
+   "N"
+  ],
+  [
+   "oz-01",
+   0,
+   "N"
+  ],
+  [
+   "oz-02",
+   0,
+   "N"
+  ],
+  [
+   "oz-03",
+   0,
+   "N"
+  ],
+  [
+   "oz-04",
+   0,
+   "N"
+  ],
+  [
+   "oz-05",
+   0,
+   "N"
+  ],
+  [
+   "oz-06",
+   0,
+   "N"
+  ],
+  [
+   "oz-07",
+   0,
+   "N"
+  ],
+  [
+   "oz-08",
+   1,
+   "N"
+  ],
+  [
+   "oz-09",
+   1,
+   "N"
+  ],
+  [
+   "oz-10",
+   1,
+   "N"
+  ],
+  [
+   "oz-11",
+   1,
+   "N"
+  ],
+  [
+   "oz-12",
+   1,
+   "N"
+  ],
+  [
+   "oz-13",
+   1,
+   "N"
+  ],
+  [
+   "oz-14",
+   2,
+   "N"
+  ],
+  [
+   "oz-15",
+   2,
+   "N"
+  ],
+  [
+   "oz-16",
+   2,
+   "N"
+  ],
+  [
+   "oz-17",
+   2,
+   "N"
+  ],
+  [
+   "oz-18",
+   2,
+   "N"
+  ],
+  [
+   "oz-19",
+   2,
+   "N"
+  ],
+  [
+   "oz-20",
+   2,
+   "N"
+  ],
+  [
+   "oz-21",
+   2,
+   "N"
+  ],
+  [
+   "oz-22",
+   3,
+   "N"
+  ],
+  [
+   "oz-23",
+   3,
+   "N"
+  ],
+  [
+   "oz-24",
+   3,
+   "N"
+  ],
+  [
+   "oz-25",
+   4,
+   "N"
+  ],
+  [
+   "oz-26",
+   4,
+   "N"
+  ],
+  [
+   "oz-27",
+   4,
+   "N"
+  ],
+  [
+   "oz-28",
+   4,
+   "N"
+  ],
+  [
+   "oz-29",
+   5,
+   "N"
+  ],
+  [
+   "oz-30",
+   5,
+   "N"
+  ],
+  [
+   "oz-31",
+   5,
+   "N"
+  ],
+  [
+   "oz-32",
+   5,
+   "N"
+  ],
+  [
+   "oz-33",
+   6,
+   "N"
+  ],
+  [
+   "oz-34",
+   6,
+   "N"
+  ],
+  [
+   "oz-35",
+   6,
+   "N"
+  ],
+  [
+   "oz-36",
+   6,
+   "N"
+  ],
+  [
+   "oz-37",
+   7,
+   "N"
+  ],
+  [
+   "oz-38",
+   8,
+   "N"
+  ],
+  [
+   "oz-39",
+   8,
+   "N"
+  ],
+  [
+   "oz-40",
+   8,
+   "N"
+  ],
+  [
+   "oz-41",
+   9,
+   "N"
+  ],
+  [
+   "oz-42",
+   9,
+   "N"
+  ],
+  [
+   "oz-43",
+   10,
+   "N"
+  ],
+  [
+   "oz-44",
+   10,
+   "N"
+  ],
+  [
+   "oz-45",
+   11,
+   "N"
+  ],
+  [
+   "oz-46",
+   11,
+   "N"
+  ],
+  [
+   "oz-47",
+   11,
+   "N"
+  ],
+  [
+   "oz-48",
+   11,
+   "N"
+  ],
+  [
+   "oz-49",
+   11,
+   "N"
+  ],
+  [
+   "oz-50",
+   12,
+   "N"
+  ],
+  [
+   "oz-51",
+   13,
+   "N"
+  ],
+  [
+   "oz-52",
+   13,
+   "N"
+  ],
+  [
+   "oz-53",
+   14,
+   "N"
+  ],
+  [
+   "oz-54",
+   14,
+   "N"
+  ],
+  [
+   "oz-55",
+   14,
+   "N"
+  ],
+  [
+   "oz-56",
+   14,
+   "N"
+  ],
+  [
+   "oz-57",
+   14,
+   "N"
+  ],
+  [
+   "oz-58",
+   15,
+   "N"
+  ],
+  [
+   "oz-59",
+   15,
+   "N"
+  ],
+  [
+   "oz-60",
+   15,
+   "N"
+  ],
+  [
+   "oz-61",
+   16,
+   "N"
+  ],
+  [
+   "oz-62",
+   16,
+   "N"
+  ],
+  [
+   "oz-63",
+   16,
+   "N"
+  ],
+  [
+   "oz-64",
+   17,
+   "N"
+  ],
+  [
+   "oz-65",
+   17,
+   "N"
+  ],
+  [
+   "oz-66",
+   17,
+   "N"
+  ],
+  [
+   "oz-67",
+   17,
+   "N"
+  ],
+  [
+   "oz-68",
+   17,
+   "N"
+  ],
+  [
+   "oz-69",
+   18,
+   "N"
+  ],
+  [
+   "oz-70",
+   18,
+   "N"
+  ],
+  [
+   "oz-71",
+   18,
+   "N"
+  ],
+  [
+   "oz-72",
+   18,
+   "N"
+  ],
+  [
+   "oz-73",
+   18,
+   "N"
+  ],
+  [
+   "oz-74",
+   18,
+   "N"
+  ],
+  [
+   "oz-75",
+   18,
+   "N"
+  ],
+  [
+   "oz-76",
+   19,
+   "N"
+  ]
+ ],
+ "gaps": [
+  168,
+  168,
+  24,
+  168,
+  168,
+  24,
+  168,
+  312,
+  168,
+  168,
+  168,
+  168,
+  24,
+  480,
+  168,
+  168,
+  24,
+  168,
+  168,
+  24,
+  24,
+  312,
+  168,
+  168,
+  312,
+  168,
+  24,
+  168,
+  480,
+  168,
+  168,
+  168,
+  312,
+  24,
+  168,
+  24,
+  312,
+  312,
+  168,
+  168,
+  480,
+  168,
+  312,
+  168,
+  312,
+  168,
+  168,
+  168,
+  24,
+  480,
+  312,
+  168,
+  312,
+  168,
+  24,
+  24,
+  24,
+  312,
+  168,
+  24,
+  480,
+  168,
+  24,
+  312,
+  168,
+  24,
+  168,
+  24,
+  312,
+  24,
+  168,
+  24,
+  24,
+  168,
+  24,
+  312,
+  0
+ ],
+ "scenes": [
+  [
+   0,
+   "草原上的小屋",
+   "Prairie home"
+  ],
+  [
+   14,
+   "多萝西的笑声",
+   "A reason to laugh"
+  ],
+  [
+   29,
+   "风从两边来",
+   "Two winds"
+  ],
+  [
+   41,
+   "床底下的托托",
+   "Under the bed"
+  ],
+  [
+   50,
+   "飞起来的房子",
+   "Up in the air"
+  ],
+  [
+   61,
+   "风中的安眠",
+   "Above the storm"
+  ]
+ ],
+ "questions": [
+  {
+   "at": 1,
+   "q": [
+    "Why was the house so small?",
+    "小屋为什么这么小？"
+   ],
+   "options": [
+    [
+     "Henry lived alone.",
+     "亨利独居。"
+    ],
+    [
+     "The wood had to come a long way.",
+     "木料要从很远的地方运来。"
+    ],
+    [
+     "The roof was too low.",
+     "屋顶太矮。"
+    ]
+   ],
+   "why": [
+    "The lumber had to travel many miles by wagon.",
+    "建房木料要用马车从许多英里外运来。"
+   ],
+   "key": 1,
+   "evidence": [
+    1
+   ],
+   "target": [
+    "by wagon",
+    "用马车",
+    "in a cart pulled by horses"
+   ]
+  },
+  {
+   "at": 25,
+   "q": [
+    "Who kept Dorothy from growing as gray as the prairie?",
+    "谁让多萝西没有像草原那样变得灰暗？"
+   ],
+   "options": [
+    [
+     "Uncle Henry",
+     "亨利叔叔"
+    ],
+    [
+     "Aunt Em",
+     "爱姆婶婶"
+    ],
+    [
+     "Toto",
+     "托托"
+    ]
+   ],
+   "why": [
+    "Toto made her laugh even when the family and landscape seemed gray.",
+    "托托逗她发笑，没让她和周围的一切一样变得灰暗。"
+   ],
+   "key": 2,
+   "evidence": [
+    25
+   ],
+   "target": [
+    "made Dorothy laugh",
+    "逗多萝西笑",
+    "caused Dorothy to laugh"
+   ]
+  },
+  {
+   "at": 36,
+   "q": [
+    "How could they tell the wind was also coming from the south?",
+    "他们如何看出南边也有风吹来？"
+   ],
+   "options": [
+    [
+     "Ripples crossed the grass.",
+     "草浪从那边涌来。"
+    ],
+    [
+     "The front door blew open.",
+     "前门被风吹开了。"
+    ],
+    [
+     "Rain fell on the roof.",
+     "雨打在屋顶上。"
+    ]
+   ],
+   "why": [
+    "They turned south and saw waves moving through the grass from that side.",
+    "他们转头望向南方，看见草浪也从那边涌来。"
+   ],
+   "key": 0,
+   "evidence": [
+    35,
+    36
+   ],
+   "target": [
+    "ripples",
+    "波纹，草浪",
+    "small waves of movement"
+   ]
+  },
+  {
+   "at": 45,
+   "q": [
+    "What slowed Dorothy down on the way to the cellar?",
+    "什么事耽搁了多萝西去地窖？"
+   ],
+   "options": [
+    [
+     "She could not open the door.",
+     "她打不开门。"
+    ],
+    [
+     "She went to get Toto.",
+     "她去捉托托了。"
+    ],
+    [
+     "She looked for her uncle.",
+     "她在找叔叔。"
+    ]
+   ],
+   "why": [
+    "Toto had hidden under the bed. Dorothy went to catch him.",
+    "托托钻到床底下，多萝西赶去捉它。"
+   ],
+   "key": 1,
+   "evidence": [
+    45
+   ],
+   "target": [
+    "hid under the bed",
+    "躲在床下",
+    "went out of sight beneath the bed"
+   ]
+  },
+  {
+   "at": 60,
+   "q": [
+    "What did the motion feel like after the first few turns?",
+    "开头转了几圈之后，坐在屋里的感觉怎么样？"
+   ],
+   "options": [
+    [
+     "Falling down a hole",
+     "像掉进洞里"
+    ],
+    [
+     "Racing in a wagon",
+     "像坐在飞奔的马车上"
+    ],
+    [
+     "Rocking in a cradle",
+     "像躺在摇篮里轻轻摇晃"
+    ]
+   ],
+   "why": [
+    "The movement reminded Dorothy of a baby being rocked in a cradle.",
+    "起初的旋转过去后，多萝西觉得自己像躺在摇篮里的婴儿。"
+   ],
+   "key": 2,
+   "evidence": [
+    59,
+    60
+   ],
+   "target": [
+    "being rocked gently",
+    "被轻轻摇晃",
+    "moving softly back and forth"
+   ]
+  },
+  {
+   "at": 72,
+   "q": [
+    "Why did Dorothy stop worrying?",
+    "多萝西为什么不再担心了？"
+   ],
+   "options": [
+    [
+     "Hours passed without anything terrible happening.",
+     "几个小时过去，什么可怕的事也没发生。"
+    ],
+    [
+     "The house came to a stop.",
+     "房子停了下来。"
+    ],
+    [
+     "She heard Aunt Em outside.",
+     "她听见爱姆婶婶在外面喊她。"
+    ]
+   ],
+   "why": [
+    "After several quiet hours she decided to wait and see what would happen.",
+    "几个小时过去，担心的事没有发生。她决定静静等下去。"
+   ],
+   "key": 0,
+   "evidence": [
+    72,
+    73
+   ],
+   "target": [
+    "nothing terrible happened",
+    "什么可怕的事也没发生",
+    "no serious harm came to her"
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "at": 0,
+   "target": [
+    "in the midst of",
+    "在……的腹地",
+    "in the middle of"
+   ],
+   "span": [
+    985,
+    1641
+   ],
+   "tip": [
+    "先抓 Dorothy lived，再把 in the midst of 和地点连起来听。两个 who 从句分别补充亨利和爱姆的身份。",
+    "Listen for Dorothy lived, then the place. Each who clause tells you about a different person."
+   ]
+  },
+  {
+   "at": 4,
+   "target": [
+    "a little bed",
+    "一张小床",
+    "a small bed"
+   ],
+   "span": [
+    4490,
+    5140
+   ],
+   "tip": [
+    "前半句有 had。后半句说 and Dorothy a little bed，省略了重复的 had。听 a 是怎样轻轻带过去的。",
+    "The second person gets a second bed. The verb had is understood after Dorothy. Listen for the light a before little."
+   ]
+  },
+  {
+   "at": 8,
+   "target": [
+    "nothing but",
+    "除了……什么也没有",
+    "only"
+   ],
+   "span": [
+    3570,
+    4455
+   ],
+   "tip": [
+    "nothing but 合起来相当于 only。先弄清她看见了什么，再听颜色和方向。",
+    "Nothing but means only. Identify what Dorothy could see before listening for its colour and location."
+   ]
+  },
+  {
+   "at": 19,
+   "target": [
+    "so startled",
+    "吓了一大跳",
+    "so surprised by something sudden"
+   ],
+   "span": [
+    4365,
+    5300
+   ],
+   "tip": [
+    "先略过插入的 who was an orphan。so startled 后面的 that 引出婶婶受惊时的反应。",
+    "Set aside who was an orphan. Listen for so startled, then for the result after that."
+   ]
+  },
+  {
+   "at": 25,
+   "target": [
+    "made Dorothy laugh",
+    "逗多萝西笑",
+    "caused Dorothy to laugh"
+   ],
+   "span": [
+    1057,
+    2208
+   ],
+   "tip": [
+    "It was Toto that … 把托托放在重点位置。make 后面接人，再接动词原形 laugh。",
+    "It was Toto that puts the focus on the dog. After made and the person’s name, the verb is simply laugh."
+   ]
+  },
+  {
+   "at": 26,
+   "target": [
+    "a little black dog",
+    "一只小黑狗",
+    "a small dog with black fur"
+   ],
+   "span": [
+    2445,
+    3792
+   ],
+   "tip": [
+    "这里 little 描述狗的大小。换成 a little more time 就表示再多一点时间。两处的冠词 a 都很轻，Plan A 里的 A 则读字母名。",
+    "Little describes the dog’s size. In a little more time it tells you how much. Both start with a light a. In Plan A the last word is the letter name."
+   ]
+  },
+  {
+   "at": 30,
+   "target": [
+    "grayer than usual",
+    "比平时更灰暗",
+    "more gray than it normally was"
+   ],
+   "span": [
+    5208,
+    6528
+   ],
+   "tip": [
+    "先听到 grayer，再找比较对象 than usual。前面的 even 强调今天的天空比平时还暗。",
+    "Grayer signals a comparison. Than usual gives you the reference point. Even adds emphasis."
+   ]
+  },
+  {
+   "at": 34,
+   "target": [
+    "bowed in waves",
+    "一浪接一浪地弯下去",
+    "bent down one group after another"
+   ],
+   "span": [
+    3067,
+    4077
+   ],
+   "tip": [
+    "把 long grass 当成主语。这里的 bowed 与 loud 押韵，形容草像人鞠躬一样弯下去。",
+    "The subject is the long grass. Bowed rhymes with loud here. Picture the grass bending down."
+   ]
+  },
+  {
+   "at": 39,
+   "target": [
+    "look after",
+    "照看",
+    "take care of"
+   ],
+   "span": [
+    747,
+    1438
+   ],
+   "tip": [
+    "把 look after 当成一个动作来听。下一句提到牛和马，可以推断这里的 stock 指牲畜。",
+    "Hear look after as a unit. The cows and horses in the next line tell you what stock means here."
+   ]
+  },
+  {
+   "at": 42,
+   "target": [
+    "close at hand",
+    "近在眼前",
+    "very near"
+   ],
+   "span": [
+    1942,
+    2904
+   ],
+   "tip": [
+    "这里的 close 说的是距离，结尾是清辅音 /s/。三个词一起形容危险已经迫在眉睫。",
+    "Close ends in /s/ because it means near. The danger is about to reach the house."
+   ]
+  },
+  {
+   "at": 45,
+   "target": [
+    "hid under the bed",
+    "躲到床底下",
+    "went out of sight beneath the bed"
+   ],
+   "span": [
+    2570,
+    3620
+   ],
+   "tip": [
+    "先抓住托托的两个动作 jumped 和 hid，再听 and 后面主语换成了谁。hid 是 hide 的过去式。",
+    "Toto jumped and hid. Listen for the new subject after the next and. Hid is the past of hide."
+   ]
+  },
+  {
+   "at": 49,
+   "target": [
+    "lost her footing",
+    "脚下不稳，失去平衡",
+    "could no longer stand firmly"
+   ],
+   "span": [
+    1935,
+    2850
+   ],
+   "tip": [
+    "so hard 把摇晃的程度说出来，that 后面有两个结果。她先站不稳，接着跌坐下去。",
+    "So hard tells you how much the house shook. Listen for two results after that. She lost her balance and sat down."
+   ]
+  },
+  {
+   "at": 52,
+   "target": [
+    "as if",
+    "仿佛",
+    "as though"
+   ],
+   "span": [
+    875,
+    1115
+   ],
+   "tip": [
+    "felt as if 引出一种感受。多萝西还在屋里，却感觉像坐着气球升空。",
+    "Felt as if introduces a comparison. The house feels like a balloon rising into the air."
+   ]
+  },
+  {
+   "at": 55,
+   "target": [
+    "higher and higher",
+    "越来越高",
+    "further and further above the ground"
+   ],
+   "span": [
+    4331,
+    5544
+   ],
+   "tip": [
+    "长主语的核心是 pressure。跳过 of the wind 和地点，先听 pressure raised it up，再听上升到哪里。",
+    "Find the subject pressure and the verb raised. The words in between describe the wind. The next part tells you how far the house rose."
+   ]
+  },
+  {
+   "at": 60,
+   "target": [
+    "being rocked gently",
+    "被轻轻摇晃",
+    "moving softly back and forth"
+   ],
+   "span": [
+    1625,
+    3107
+   ],
+   "tip": [
+    "被动语态 were being rocked 表示当时正在发生的动作。最后的摇篮比喻帮你体会 gently 的语气。",
+    "Were being rocked describes an action in progress. Listen for the comparison with a baby in a cradle."
+   ]
+  },
+  {
+   "at": 67,
+   "target": [
+    "crept to the hole",
+    "悄悄爬到洞边",
+    "moved slowly to the opening"
+   ],
+   "span": [
+    282,
+    1227
+   ],
+   "tip": [
+    "crept 结尾的 t 紧挨着 to 的 t。顺着听 crept、caught、dragged，三个过去式连起救托托的动作。",
+    "The final t of crept meets the t of to. Follow the three past verbs, crept, caught and dragged, as Dorothy rescues Toto."
+   ]
+  },
+  {
+   "at": 69,
+   "target": [
+    "got over her fright",
+    "渐渐不那么害怕了",
+    "recovered from being scared"
+   ],
+   "span": [
+    3759,
+    5040
+   ],
+   "tip": [
+    "get over 在这里是从惊吓中恢复。先听前面的 hour after hour，体会这个变化用了多长时间。",
+    "Get over means recover from a feeling. Hour after hour shows you how slowly the change happened."
+   ]
+  },
+  {
+   "at": 76,
+   "target": [
+    "fell fast asleep",
+    "沉沉睡着了",
+    "went into a deep sleep"
+   ],
+   "span": [
+    6409,
+    8040
+   ],
+   "tip": [
+    "fast 在这里表示睡得很沉。开头 in spite of 后面有两件事，一件是屋子摇晃，另一件是风声呼号。",
+    "Fast means deeply here. After in spite of, listen for two things that might have kept Dorothy awake."
+   ]
+  }
+ ],
+ "cn": [
+  "多萝西住在堪萨斯州辽阔的大草原腹地，和种田的亨利叔叔以及他的妻子爱姆婶婶住在一起。",
+  "他们的屋子很小，建房的木料得用马车从许多英里外运来。",
+  "四面墙，一层地板，再加一个屋顶，就围成了这么一间屋子。",
+  "屋里摆着一座锈迹斑斑的炉灶、一个碗柜、一张桌子、三四把椅子，还有几张床。",
+  "亨利叔叔和爱姆婶婶在屋角有一张大床，多萝西在另一个角落里有一张小床。",
+  "屋里没有阁楼，也没有地下室，只有在地上挖的一个小洞，叫作避风地窖。",
+  "遇上那种威力大得能把沿途房屋全都摧毁的旋风，一家人就可以躲进去。",
+  "地板正中有一扇活板门，从那里顺着梯子下去，就进了那个又小又黑的洞。",
+  "多萝西站在门口向四下望去，映入眼帘的只有一望无际、灰蒙蒙的草原。",
+  "平坦的原野向四面八方一直铺到天边，连一棵树、一座房子也没有。",
+  "太阳把翻耕过的土地晒成了灰乎乎的一片，上面布满细小的裂缝。",
+  "就连草也不是绿色的。太阳把长草的叶尖晒焦了，成了随处可见的那种灰色。",
+  "屋子也曾刷过油漆，可太阳把漆晒得起了泡，雨水又把它冲掉了。",
+  "如今，这座房子也和别处一样灰暗无光。",
+  "爱姆婶婶初来这里安家时，还是个年轻漂亮的媳妇。",
+  "阳光和风也改变了她。",
+  "它们带走了她眼里的神采，只留下一片黯淡的灰色。",
+  "它们还夺走了她面颊和嘴唇上的红润，那些地方也都变得灰白了。",
+  "她瘦得两颊凹陷，如今再也不笑了。",
+  "多萝西是个孤儿。她刚到婶婶身边时，那孩子的笑声着实吓了婶婶一跳，",
+  "以至于每当多萝西欢快的声音传来，婶婶就会尖叫一声，用手捂住心口。",
+  "直到现在，婶婶望着小姑娘还会纳闷，这里能有什么让她笑得出来呢？",
+  "亨利叔叔从来不笑。",
+  "他从早到晚埋头干活，根本不知道快乐是什么。",
+  "从长胡子到粗皮靴，他也是一身灰。他神情严肃，很少开口。",
+  "是托托逗得多萝西哈哈大笑，没让她也变得像周遭的一切那样灰暗。",
+  "托托可不是灰色的。它是只小黑狗，",
+  "有一身丝绸般柔滑的长毛，小巧逗趣的鼻子两边，一双黑眼睛闪着快活的光。",
+  "托托成天玩耍，多萝西总和它一起玩。她爱极了这只小狗。",
+  "可是今天，他们没有玩。",
+  "亨利叔叔坐在门阶上，焦急地望着比往常还要灰暗的天空。",
+  "多萝西抱着托托站在门口，也抬头望着天。",
+  "爱姆婶婶正在洗碗。",
+  "他们听见遥远的北方传来低沉的风声，像一阵哀号。",
+  "亨利叔叔和多萝西看见，风暴来临前，高高的野草一浪接一浪地俯下身去。",
+  "这时，南边的空中也传来一阵尖锐的呼啸。",
+  "他们朝那边望去，只见草浪也从那个方向涌来。",
+  "亨利叔叔突然站了起来。",
+  "“爱姆，旋风要来了！”他冲妻子喊道。",
+  "“我去照看牲口。”",
+  "说完，他朝关着牛马的棚子跑去。",
+  "爱姆婶婶撂下手里的活儿，走到门口。",
+  "只看了一眼，她就知道危险近在眼前。",
+  "“快，多萝西！”她尖声喊道。",
+  "“快往地窖跑！”",
+  "托托从多萝西怀里跳了出去，钻到床底下，多萝西赶紧去捉它。",
+  "爱姆婶婶吓坏了。她猛地掀开地板上的活板门，顺着梯子爬进了那个又小又黑的洞。",
+  "多萝西总算捉住了托托，正要跟着婶婶下去。",
+  "她刚走到屋子中间，风里忽然传来一声刺耳的尖啸。",
+  "房子摇得那么厉害，她脚下一个不稳，猛地跌坐在地板上。",
+  "接着，怪事发生了。",
+  "房子打了两三个转，慢慢向空中升去。",
+  "多萝西觉得自己仿佛坐着气球往上飘。",
+  "南北两股风恰好在房子所在的地方相遇，那里便成了旋风的正中心。",
+  "旋风中心的空气通常是静止的，",
+  "可房子四周强大的风压把它托得越来越高，",
+  "一直托到了旋风的最顶端。",
+  "房子停在那个高度，轻轻松松就被带到了很远很远的地方，像你带着一根羽毛那么轻巧。",
+  "四下一片漆黑，风在身旁可怕地呼号着，多萝西却觉得自己坐得还挺舒服。",
+  "除了起初转了几圈，后来房子又猛地倾斜了一次，",
+  "她只觉得自己在轻轻地摇晃，像个躺在摇篮里的婴儿。",
+  "托托可不喜欢这样。",
+  "它在屋里跑来跑去，一会儿在这儿，一会儿在那儿，汪汪直叫。",
+  "多萝西却一动不动地坐在地板上，等着看接下来会发生什么。",
+  "有一回，托托靠敞开的活板门太近，掉了下去。小姑娘起初还以为再也见不到它了。",
+  "不过很快，她就看见一只狗耳朵从洞里竖了起来。",
+  "原来强大的气压托住了托托，没让它掉下去。",
+  "她爬到洞口，抓住托托的耳朵，把它拖回了屋里。",
+  "随后她关上了活板门，免得再出意外。",
+  "一个钟头，又一个钟头过去了。多萝西渐渐不再害怕。",
+  "可她觉得很孤单，四周的风尖啸得那么响，简直要把她震聋了。",
+  "一开始，她还在想，等房子重新落地，自己会不会摔得粉身碎骨。",
+  "可一连几个钟头过去，什么可怕的事也没发生，",
+  "她便不再担心，决定安下心来，看看往后究竟会怎样。",
+  "最后，她沿着摇晃的地板爬到床边，在床上躺了下来。",
+  "托托也跟了过去，挨着她卧下。",
+  "尽管屋子还在摇晃，风还在哀号，多萝西很快就合上双眼，沉沉睡去。"
+ ],
+ "defs": {
+  "dorothy": [
+   "多萝西，故事中的小姑娘",
+   "the girl in this story"
+  ],
+  "lived": [
+   "居住过",
+   "had a home in a particular place"
+  ],
+  "in": [
+   "在……里面",
+   "inside a place or area"
+  ],
+  "the": [
+   "指特定的人或事物",
+   "points to someone or something in particular"
+  ],
+  "midst": [
+   "中部，深处",
+   "the middle of an area"
+  ],
+  "of": [
+   "……的",
+   "links something to what it belongs to or is part of"
+  ],
+  "great": [
+   "广阔的，巨大的",
+   "very large or powerful"
+  ],
+  "kansas": [
+   "堪萨斯州",
+   "a state in the central United States"
+  ],
+  "prairies": [
+   "大草原",
+   "wide areas of open grassland"
+  ],
+  "with": [
+   "和……一起",
+   "together with someone or something"
+  ],
+  "uncle": [
+   "叔叔，伯伯或舅舅",
+   "a brother of a parent, or an aunt’s husband"
+  ],
+  "henry": [
+   "亨利，农场主人",
+   "the farmer who lives with Dorothy"
+  ],
+  "who": [
+   "指前面提到的人",
+   "introduces more information about a person"
+  ],
+  "was": [
+   "是，处于某种状态",
+   "past form of be with I, he, she or it"
+  ],
+  "a": [
+   "一个，一种",
+   "introduces one thing or a member of a group"
+  ],
+  "farmer": [
+   "农场主，农民",
+   "someone who grows crops or keeps farm animals"
+  ],
+  "and": [
+   "和，又，接着",
+   "joins people, things or events"
+  ],
+  "aunt": [
+   "婶婶，姑姑或姨妈",
+   "a sister of a parent, or an uncle’s wife"
+  ],
+  "em": [
+   "爱姆，亨利叔叔的妻子",
+   "the name of Dorothy’s aunt"
+  ],
+  "farmer's": [
+   "农场主的",
+   "belonging or related to the farmer"
+  ],
+  "wife": [
+   "妻子",
+   "a woman someone is married to"
+  ],
+  "their": [
+   "他们的",
+   "belonging to them"
+  ],
+  "house": [
+   "房屋",
+   "a building people live in"
+  ],
+  "small": [
+   "小的",
+   "not large"
+  ],
+  "for": [
+   "因为，由于",
+   "introduces the reason for something"
+  ],
+  "lumber": [
+   "建筑木材",
+   "wood cut into boards for building"
+  ],
+  "to": [
+   "引出动作或方向",
+   "signals the basic form of a verb or a direction"
+  ],
+  "build": [
+   "建造",
+   "make a structure by putting its parts together"
+  ],
+  "it": [
+   "它，指前面说到的事物",
+   "refers to a thing already mentioned"
+  ],
+  "had": [
+   "有，曾经",
+   "past form of have"
+  ],
+  "be": [
+   "是，处于",
+   "exist or have a particular quality"
+  ],
+  "carried": [
+   "被运送",
+   "moved from one place to another"
+  ],
+  "by": [
+   "通过，借助",
+   "using a particular method"
+  ],
+  "wagon": [
+   "四轮运货马车",
+   "a large cart pulled by horses"
+  ],
+  "many": [
+   "许多",
+   "a large number of"
+  ],
+  "miles": [
+   "英里，1 英里约 1.61 千米",
+   "units of distance, each about 1.6 kilometres"
+  ],
+  "there": [
+   "用于说明某物存在",
+   "used with be to introduce what exists"
+  ],
+  "were": [
+   "是，曾经处于",
+   "past form of be with you, we or they"
+  ],
+  "four": [
+   "四",
+   "one more than three"
+  ],
+  "walls": [
+   "墙壁",
+   "upright sides of a room or building"
+  ],
+  "floor": [
+   "地板",
+   "the surface you stand on inside a room"
+  ],
+  "roof": [
+   "屋顶",
+   "the covering on top of a building"
+  ],
+  "which": [
+   "指前面提到的事物",
+   "adds information about something just mentioned"
+  ],
+  "made": [
+   "构成，组成",
+   "formed something when put together"
+  ],
+  "one": [
+   "一，一个",
+   "a single person or thing"
+  ],
+  "room": [
+   "房间",
+   "a separate space inside a building"
+  ],
+  "this": [
+   "这个，眼前的",
+   "the particular one being discussed"
+  ],
+  "contained": [
+   "里面有",
+   "had something inside"
+  ],
+  "rusty": [
+   "生锈的",
+   "covered with brownish marks on old metal"
+  ],
+  "looking": [
+   "看起来……的",
+   "having a particular appearance"
+  ],
+  "cookstove": [
+   "炉灶",
+   "a stove for preparing food"
+  ],
+  "cupboard": [
+   "碗柜，橱柜",
+   "a cabinet with doors and shelves"
+  ],
+  "dishes": [
+   "碗碟，餐具",
+   "plates, bowls and similar kitchen items"
+  ],
+  "table": [
+   "桌子",
+   "a piece of furniture with a flat top"
+  ],
+  "three": [
+   "三",
+   "one more than two"
+  ],
+  "or": [
+   "或者",
+   "links possible choices"
+  ],
+  "chairs": [
+   "椅子",
+   "seats for one person, usually with a back"
+  ],
+  "beds": [
+   "床",
+   "pieces of furniture for sleeping"
+  ],
+  "big": [
+   "大的",
+   "large in size"
+  ],
+  "bed": [
+   "床",
+   "a piece of furniture for sleeping"
+  ],
+  "corner": [
+   "角落",
+   "the place where two sides meet"
+  ],
+  "little": [
+   "小的",
+   "small in size"
+  ],
+  "another": [
+   "另一个",
+   "one more or a different one"
+  ],
+  "no": [
+   "没有",
+   "not any"
+  ],
+  "garret": [
+   "阁楼",
+   "a small room directly under a roof"
+  ],
+  "at": [
+   "在，向",
+   "points to a place, time or target"
+  ],
+  "all": [
+   "全部，完全",
+   "the whole amount or extent"
+  ],
+  "cellar": [
+   "地窖",
+   "a room below ground level"
+  ],
+  "except": [
+   "除了……以外",
+   "leaving one thing out"
+  ],
+  "hole": [
+   "洞，坑",
+   "an opening or hollow space"
+  ],
+  "dug": [
+   "挖出的",
+   "made a hole by removing earth"
+  ],
+  "ground": [
+   "地面，土地",
+   "the surface of the earth"
+  ],
+  "called": [
+   "被称作",
+   "given a particular name"
+  ],
+  "cyclone": [
+   "旋风，故事中卷起房屋的风暴",
+   "a powerful storm with winds moving in a circle"
+  ],
+  "where": [
+   "在……的地方",
+   "introduces a place or position"
+  ],
+  "family": [
+   "一家人",
+   "people related to one another"
+  ],
+  "could": [
+   "可以，能够",
+   "shows that something was possible"
+  ],
+  "go": [
+   "去，前往",
+   "move to another place"
+  ],
+  "case": [
+   "情况，可能发生的事",
+   "a situation that may occur"
+  ],
+  "those": [
+   "那些",
+   "points to several particular things"
+  ],
+  "whirlwinds": [
+   "旋风",
+   "columns of air spinning very quickly"
+  ],
+  "arose": [
+   "出现，刮起",
+   "began to happen or appear"
+  ],
+  "mighty": [
+   "强大的",
+   "very powerful"
+  ],
+  "enough": [
+   "足以",
+   "as much as is needed"
+  ],
+  "crush": [
+   "压垮，摧毁",
+   "break something by pushing hard against it"
+  ],
+  "any": [
+   "任何一个",
+   "whichever one it might be"
+  ],
+  "building": [
+   "建筑物",
+   "a structure such as a house"
+  ],
+  "its": [
+   "它的",
+   "belonging to it"
+  ],
+  "path": [
+   "路线，经过的地方",
+   "the route something takes"
+  ],
+  "reached": [
+   "到达，抵达",
+   "got to a place or point"
+  ],
+  "trap": [
+   "与 door 合用指活板门",
+   "in trap door, the lid over an opening in the floor"
+  ],
+  "door": [
+   "门",
+   "a movable panel that opens an entrance"
+  ],
+  "middle": [
+   "中央，中间",
+   "the central part"
+  ],
+  "from": [
+   "从，来自",
+   "marks a starting point"
+  ],
+  "ladder": [
+   "梯子",
+   "a frame with steps for climbing"
+  ],
+  "led": [
+   "通向，引向",
+   "provided a way to a place"
+  ],
+  "down": [
+   "向下",
+   "towards a lower place"
+  ],
+  "into": [
+   "进入……里面",
+   "moving to the inside of something"
+  ],
+  "dark": [
+   "黑暗的",
+   "with very little light"
+  ],
+  "when": [
+   "当……时",
+   "at the time something happens"
+  ],
+  "stood": [
+   "站着",
+   "was on one’s feet"
+  ],
+  "doorway": [
+   "门口",
+   "the opening you walk through to enter a room"
+  ],
+  "looked": [
+   "看，望",
+   "turned one’s eyes towards something"
+  ],
+  "around": [
+   "向四周，在周围",
+   "on different sides"
+  ],
+  "she": [
+   "她",
+   "the girl or woman being discussed"
+  ],
+  "see": [
+   "看见",
+   "notice something with your eyes"
+  ],
+  "nothing": [
+   "什么也没有",
+   "not a single thing"
+  ],
+  "but": [
+   "但是，除了",
+   "introduces a contrast or an exception"
+  ],
+  "gray": [
+   "灰色的",
+   "the colour between black and white"
+  ],
+  "prairie": [
+   "大草原",
+   "a wide open area of grassland"
+  ],
+  "on": [
+   "在……上面，在某侧",
+   "in contact with a surface or on a side"
+  ],
+  "every": [
+   "每一个",
+   "all the members of a group, considered separately"
+  ],
+  "side": [
+   "一边，一侧",
+   "one of the areas around something"
+  ],
+  "not": [
+   "不，没有",
+   "makes the meaning negative"
+  ],
+  "tree": [
+   "树",
+   "a tall plant with a wooden trunk"
+  ],
+  "nor": [
+   "也没有",
+   "adds a second negative possibility"
+  ],
+  "broke": [
+   "打断，使不再连成一片",
+   "interrupted a continuous view"
+  ],
+  "broad": [
+   "宽广的",
+   "wide from one side to the other"
+  ],
+  "sweep": [
+   "一大片连绵的地带",
+   "a large stretch of land"
+  ],
+  "flat": [
+   "平坦的",
+   "level and without hills"
+  ],
+  "country": [
+   "开阔的乡野",
+   "an area of open land outside towns"
+  ],
+  "that": [
+   "那个，引出从句",
+   "points to something or introduces a clause"
+  ],
+  "edge": [
+   "边缘，尽头",
+   "the outer limit of something"
+  ],
+  "sky": [
+   "天空",
+   "the open space above the earth"
+  ],
+  "directions": [
+   "方向",
+   "the ways you can look or move"
+  ],
+  "sun": [
+   "太阳",
+   "the star that gives us light and warmth"
+  ],
+  "baked": [
+   "晒干，烤硬",
+   "made very dry and hard with heat"
+  ],
+  "plowed": [
+   "犁过的",
+   "turned over with a tool to prepare for planting"
+  ],
+  "land": [
+   "土地，田地",
+   "ground used for growing crops"
+  ],
+  "mass": [
+   "一大片，一整块",
+   "a large amount joined together"
+  ],
+  "cracks": [
+   "裂缝",
+   "thin openings in a hard surface"
+  ],
+  "running": [
+   "延伸，穿过",
+   "stretching along a surface"
+  ],
+  "through": [
+   "穿过，遍布",
+   "from one part or side to another"
+  ],
+  "even": [
+   "甚至，连……也",
+   "draws attention to a surprising fact"
+  ],
+  "grass": [
+   "草，青草",
+   "a plant with thin green leaves"
+  ],
+  "green": [
+   "绿色的",
+   "the colour of fresh leaves"
+  ],
+  "burned": [
+   "晒焦，灼伤",
+   "damaged by strong heat"
+  ],
+  "tops": [
+   "顶端，尖端",
+   "the highest parts"
+  ],
+  "long": [
+   "长的，持续很久的",
+   "extending a great distance or time"
+  ],
+  "blades": [
+   "草叶",
+   "long narrow leaves of grass"
+  ],
+  "until": [
+   "直到……为止",
+   "up to a particular point in time"
+  ],
+  "they": [
+   "他们，它们",
+   "the people or things already mentioned"
+  ],
+  "same": [
+   "相同的",
+   "exactly like something else"
+  ],
+  "color": [
+   "颜色",
+   "a quality such as red or gray"
+  ],
+  "seen": [
+   "被看见的",
+   "noticed with the eyes"
+  ],
+  "everywhere": [
+   "到处",
+   "in every place"
+  ],
+  "once": [
+   "曾经，从前",
+   "at some time in the past"
+  ],
+  "been": [
+   "曾处于，已经",
+   "the form of be used after have"
+  ],
+  "painted": [
+   "刷过漆的",
+   "covered with a coloured coating"
+  ],
+  "blistered": [
+   "使起泡",
+   "made small bubbles form on a surface"
+  ],
+  "paint": [
+   "油漆，漆面",
+   "a coloured liquid coating that dries on a surface"
+  ],
+  "rains": [
+   "一场场雨",
+   "periods of wet weather"
+  ],
+  "washed": [
+   "冲洗，冲刷",
+   "removed or cleaned with water"
+  ],
+  "away": [
+   "离开，去掉",
+   "to another place or out of sight"
+  ],
+  "now": [
+   "现在，这时",
+   "at the present moment or that point in the story"
+  ],
+  "as": [
+   "如同，当……时",
+   "compares things or links events in time"
+  ],
+  "dull": [
+   "暗淡无光的",
+   "lacking brightness"
+  ],
+  "everything": [
+   "一切事物",
+   "all the things in a group"
+  ],
+  "else": [
+   "其他的",
+   "other than the one mentioned"
+  ],
+  "came": [
+   "来到，出现",
+   "moved towards someone or appeared"
+  ],
+  "live": [
+   "生活，居住",
+   "have a home somewhere"
+  ],
+  "young": [
+   "年轻的",
+   "at an early stage of life"
+  ],
+  "pretty": [
+   "漂亮的",
+   "attractive to look at"
+  ],
+  "wind": [
+   "风",
+   "air moving outdoors"
+  ],
+  "changed": [
+   "使改变",
+   "made someone or something different"
+  ],
+  "her": [
+   "她，她的",
+   "refers to the female person just mentioned"
+  ],
+  "too": [
+   "也，过于",
+   "also, or more than is wanted"
+  ],
+  "taken": [
+   "拿走，带走",
+   "removed from a place or person"
+  ],
+  "sparkle": [
+   "眼里的神采",
+   "a bright lively look"
+  ],
+  "eyes": [
+   "眼睛",
+   "the parts of the body used for seeing"
+  ],
+  "left": [
+   "使……处于某种状态",
+   "caused something to remain in a particular state"
+  ],
+  "them": [
+   "他们，它们",
+   "refers back to several people or things"
+  ],
+  "sober": [
+   "暗淡的，素净的",
+   "quiet in colour, with little brightness"
+  ],
+  "red": [
+   "红润，红色",
+   "a warm colour like that of blood"
+  ],
+  "cheeks": [
+   "脸颊",
+   "the sides of the face below the eyes"
+  ],
+  "lips": [
+   "嘴唇",
+   "the two soft edges of the mouth"
+  ],
+  "also": [
+   "也",
+   "in addition"
+  ],
+  "thin": [
+   "瘦的",
+   "having little flesh on the body"
+  ],
+  "gaunt": [
+   "憔悴消瘦的",
+   "very thin, often with hollow cheeks"
+  ],
+  "never": [
+   "从不",
+   "at no time"
+  ],
+  "smiled": [
+   "微笑",
+   "showed happiness by turning up the corners of the mouth"
+  ],
+  "an": [
+   "一个，用在元音音素前",
+   "a form of a used before a vowel sound"
+  ],
+  "orphan": [
+   "孤儿",
+   "a child whose parents have died"
+  ],
+  "first": [
+   "起初，第一次",
+   "before any other time"
+  ],
+  "so": [
+   "如此，这么",
+   "to such a degree"
+  ],
+  "startled": [
+   "受惊的",
+   "suddenly surprised or frightened"
+  ],
+  "child's": [
+   "孩子的",
+   "belonging to or made by the child"
+  ],
+  "laughter": [
+   "笑声",
+   "the sound people make when they laugh"
+  ],
+  "would": [
+   "过去常会",
+   "shows what someone regularly did in the past"
+  ],
+  "scream": [
+   "尖叫",
+   "cry out in a loud high voice"
+  ],
+  "press": [
+   "按，压",
+   "push firmly against something"
+  ],
+  "hand": [
+   "手",
+   "the part at the end of an arm"
+  ],
+  "upon": [
+   "在……上，贴着",
+   "on or onto something"
+  ],
+  "heart": [
+   "心脏，心口",
+   "the organ that pumps blood around the body"
+  ],
+  "whenever": [
+   "每当",
+   "every time that"
+  ],
+  "dorothy's": [
+   "多萝西的",
+   "belonging to Dorothy"
+  ],
+  "merry": [
+   "欢快的",
+   "cheerful and full of joy"
+  ],
+  "voice": [
+   "嗓音，说话声",
+   "the sound someone makes when speaking"
+  ],
+  "ears": [
+   "耳朵",
+   "the parts of the body used for hearing"
+  ],
+  "still": [
+   "仍然，静止的",
+   "continuing until now, or without movement"
+  ],
+  "girl": [
+   "女孩",
+   "a female child"
+  ],
+  "wonder": [
+   "惊奇，疑惑",
+   "a feeling of surprise and curiosity"
+  ],
+  "find": [
+   "找到，发现",
+   "discover something"
+  ],
+  "anything": [
+   "什么事，任何事物",
+   "any thing at all"
+  ],
+  "laugh": [
+   "笑",
+   "make a sound of amusement"
+  ],
+  "laughed": [
+   "笑过",
+   "made a sound of amusement"
+  ],
+  "he": [
+   "他，这里也可指托托",
+   "refers to a male person or animal"
+  ],
+  "worked": [
+   "劳动，干活",
+   "spent time doing a job"
+  ],
+  "hard": [
+   "努力地，猛烈地",
+   "with a lot of effort or force"
+  ],
+  "morning": [
+   "早晨",
+   "the first part of the day"
+  ],
+  "till": [
+   "直到",
+   "up to a particular time"
+  ],
+  "night": [
+   "夜晚",
+   "the dark part of the day"
+  ],
+  "did": [
+   "用于构成过去时否定句",
+   "helps form a negative or question about the past"
+  ],
+  "know": [
+   "知道，懂得",
+   "understand or be familiar with something"
+  ],
+  "what": [
+   "什么，……的事物",
+   "asks about or identifies a thing"
+  ],
+  "joy": [
+   "快乐，喜悦",
+   "a feeling of great happiness"
+  ],
+  "his": [
+   "他的，它的",
+   "belonging to him"
+  ],
+  "beard": [
+   "胡子",
+   "hair that grows on the chin and cheeks"
+  ],
+  "rough": [
+   "粗糙的，粗皮的",
+   "having an uneven surface"
+  ],
+  "boots": [
+   "靴子",
+   "strong shoes that cover the ankles"
+  ],
+  "stern": [
+   "严厉的",
+   "serious and strict"
+  ],
+  "solemn": [
+   "严肃的",
+   "very serious and formal"
+  ],
+  "rarely": [
+   "很少",
+   "not often"
+  ],
+  "spoke": [
+   "开口说话",
+   "said something"
+  ],
+  "toto": [
+   "托托，多萝西的小狗",
+   "Dorothy’s little black dog"
+  ],
+  "saved": [
+   "使免于，救了",
+   "kept someone from harm or trouble"
+  ],
+  "growing": [
+   "逐渐变得",
+   "becoming something over time"
+  ],
+  "other": [
+   "其他的，另外的",
+   "different from the one already mentioned"
+  ],
+  "surroundings": [
+   "周围的环境",
+   "the things and places around someone"
+  ],
+  "black": [
+   "黑色的",
+   "the darkest colour"
+  ],
+  "dog": [
+   "狗",
+   "a common animal kept as a pet"
+  ],
+  "silky": [
+   "丝般柔滑的",
+   "soft and smooth like silk"
+  ],
+  "hair": [
+   "毛发",
+   "the fine strands that grow on a body"
+  ],
+  "twinkled": [
+   "闪闪发亮",
+   "shone with little flashes of light"
+  ],
+  "merrily": [
+   "快活地",
+   "in a happy, lively way"
+  ],
+  "either": [
+   "两边各一，每一边",
+   "each of two sides"
+  ],
+  "funny": [
+   "逗趣的",
+   "amusing or slightly odd"
+  ],
+  "wee": [
+   "小巧的",
+   "very small"
+  ],
+  "nose": [
+   "鼻子",
+   "the part of the face used for smelling"
+  ],
+  "played": [
+   "玩耍",
+   "spent time doing something for fun"
+  ],
+  "day": [
+   "一天，白天",
+   "a period of twenty-four hours or its light part"
+  ],
+  "him": [
+   "他，它，此处多指托托",
+   "the male person or animal already mentioned"
+  ],
+  "loved": [
+   "喜爱",
+   "felt very fond of someone"
+  ],
+  "dearly": [
+   "深深地",
+   "very much, with affection"
+  ],
+  "today": [
+   "今天",
+   "the day in question"
+  ],
+  "however": [
+   "然而，可是",
+   "shows that the next idea contrasts with the last"
+  ],
+  "playing": [
+   "正在玩耍",
+   "having fun together"
+  ],
+  "sat": [
+   "坐着，坐下",
+   "rested on a seat or the ground"
+  ],
+  "doorstep": [
+   "门前的台阶",
+   "a step just outside a door"
+  ],
+  "anxiously": [
+   "焦急地",
+   "in a worried way"
+  ],
+  "grayer": [
+   "更灰暗的",
+   "more gray in colour"
+  ],
+  "than": [
+   "比",
+   "introduces the second part of a comparison"
+  ],
+  "usual": [
+   "平常的",
+   "what normally happens"
+  ],
+  "arms": [
+   "双臂，怀抱",
+   "the parts of the body from shoulders to hands"
+  ],
+  "washing": [
+   "正在洗",
+   "cleaning with water"
+  ],
+  "far": [
+   "遥远的",
+   "a long way away"
+  ],
+  "north": [
+   "北方",
+   "the direction opposite south"
+  ],
+  "heard": [
+   "听到",
+   "noticed a sound"
+  ],
+  "low": [
+   "低沉的",
+   "deep or quiet in sound"
+  ],
+  "wail": [
+   "哀号般的声音",
+   "a long sad cry or sound"
+  ],
+  "bowed": [
+   "弯下了腰，俯下去",
+   "bent forward or down"
+  ],
+  "waves": [
+   "波浪，一浪接一浪",
+   "repeated rising and falling movements"
+  ],
+  "before": [
+   "在……之前",
+   "earlier than an event"
+  ],
+  "coming": [
+   "即将到来",
+   "moving closer"
+  ],
+  "storm": [
+   "暴风雨，风暴",
+   "violent weather with strong winds"
+  ],
+  "sharp": [
+   "尖锐的",
+   "high and clear in sound"
+  ],
+  "whistling": [
+   "呼啸声，哨声",
+   "a high sound made by moving air"
+  ],
+  "air": [
+   "空气，空中",
+   "the mixture of gases around us"
+  ],
+  "south": [
+   "南方",
+   "the direction opposite north"
+  ],
+  "turned": [
+   "转向，移开",
+   "changed direction"
+  ],
+  "way": [
+   "方向",
+   "the direction of movement or sight"
+  ],
+  "saw": [
+   "看见",
+   "noticed with the eyes"
+  ],
+  "ripples": [
+   "波纹，涟漪",
+   "small waves moving across a surface"
+  ],
+  "direction": [
+   "方向",
+   "the way something is going"
+  ],
+  "suddenly": [
+   "突然",
+   "quickly and without warning"
+  ],
+  "up": [
+   "向上，起来",
+   "towards a higher position"
+  ],
+  "there's": [
+   "有，等于 there is",
+   "short for there is"
+  ],
+  "i'll": [
+   "我会，等于 I will",
+   "short for I will"
+  ],
+  "look": [
+   "看，留意",
+   "turn your eyes or attention towards something"
+  ],
+  "after": [
+   "在……之后，或与 look 连用",
+   "later than something, or part of look after"
+  ],
+  "stock": [
+   "牲畜",
+   "farm animals such as cattle and horses"
+  ],
+  "then": [
+   "然后，那时",
+   "next or at that time"
+  ],
+  "ran": [
+   "跑去",
+   "moved quickly on foot"
+  ],
+  "toward": [
+   "朝，向",
+   "in the direction of"
+  ],
+  "sheds": [
+   "棚舍",
+   "simple buildings for tools or animals"
+  ],
+  "cows": [
+   "奶牛，母牛",
+   "adult female cattle"
+  ],
+  "horses": [
+   "马",
+   "large animals people ride or use to pull carts"
+  ],
+  "kept": [
+   "被饲养，被安置",
+   "housed and cared for"
+  ],
+  "dropped": [
+   "放下，停下",
+   "put down or stopped doing something"
+  ],
+  "work": [
+   "手上的活儿",
+   "a job or task"
+  ],
+  "glance": [
+   "一瞥",
+   "a quick look"
+  ],
+  "told": [
+   "使知道，表明",
+   "made something clear"
+  ],
+  "danger": [
+   "危险",
+   "the possibility of harm"
+  ],
+  "close": [
+   "很近的",
+   "near in distance or time"
+  ],
+  "quick": [
+   "快，赶快",
+   "used to urge someone to hurry"
+  ],
+  "screamed": [
+   "尖声喊道",
+   "shouted in a high loud voice"
+  ],
+  "run": [
+   "跑，快跑",
+   "move quickly on foot"
+  ],
+  "jumped": [
+   "跳了出去",
+   "pushed off suddenly with the feet"
+  ],
+  "out": [
+   "向外",
+   "away from the inside"
+  ],
+  "hid": [
+   "躲了起来",
+   "went somewhere to avoid being seen"
+  ],
+  "under": [
+   "在……下面",
+   "below something"
+  ],
+  "started": [
+   "开始，动身",
+   "began an action"
+  ],
+  "get": [
+   "去捉，去取",
+   "go and bring back someone or something"
+  ],
+  "badly": [
+   "很，非常",
+   "to a serious degree"
+  ],
+  "frightened": [
+   "害怕的",
+   "feeling afraid"
+  ],
+  "threw": [
+   "猛地做出某个动作",
+   "moved something suddenly and forcefully"
+  ],
+  "open": [
+   "敞开的",
+   "allowing a way in or out"
+  ],
+  "climbed": [
+   "攀爬",
+   "moved using hands and feet"
+  ],
+  "caught": [
+   "捉住，抓住",
+   "managed to take hold of"
+  ],
+  "last": [
+   "最后，与 at 连用表示终于",
+   "the final point, after a wait"
+  ],
+  "follow": [
+   "跟随",
+   "go after someone"
+  ],
+  "halfway": [
+   "到一半的地方",
+   "in the middle of a journey or distance"
+  ],
+  "across": [
+   "横穿，穿过",
+   "from one side to the other"
+  ],
+  "shriek": [
+   "尖啸声",
+   "a sudden high piercing sound"
+  ],
+  "shook": [
+   "摇晃，震动",
+   "moved quickly back and forth"
+  ],
+  "lost": [
+   "失去了",
+   "no longer had something"
+  ],
+  "footing": [
+   "脚下的平衡",
+   "a firm position for the feet"
+  ],
+  "strange": [
+   "奇怪的",
+   "unusual or hard to explain"
+  ],
+  "thing": [
+   "事情，东西",
+   "an object or event"
+  ],
+  "happened": [
+   "发生了",
+   "took place"
+  ],
+  "whirled": [
+   "打转，旋转",
+   "turned around very fast"
+  ],
+  "two": [
+   "二，两",
+   "one more than one"
+  ],
+  "times": [
+   "次数",
+   "how often something happens"
+  ],
+  "rose": [
+   "升起",
+   "moved upwards"
+  ],
+  "slowly": [
+   "慢慢地",
+   "without moving quickly"
+  ],
+  "felt": [
+   "感觉，觉得",
+   "experienced a physical or emotional sensation"
+  ],
+  "if": [
+   "如果，或与 as 连用表示仿佛",
+   "introduces a possibility or an imagined situation"
+  ],
+  "going": [
+   "正在移动",
+   "moving towards a place"
+  ],
+  "balloon": [
+   "气球，热气球",
+   "a large bag filled with gas that can rise into the air"
+  ],
+  "winds": [
+   "几股风",
+   "currents of moving air"
+  ],
+  "met": [
+   "相遇，交汇",
+   "came together"
+  ],
+  "exact": [
+   "精确的，正好是",
+   "completely accurate"
+  ],
+  "center": [
+   "中心",
+   "the point in the middle"
+  ],
+  "is": [
+   "是，处于",
+   "form of be with he, she or it"
+  ],
+  "generally": [
+   "通常",
+   "in most situations"
+  ],
+  "pressure": [
+   "压力",
+   "force pushing against a surface"
+  ],
+  "raised": [
+   "抬起，托起",
+   "lifted something to a higher position"
+  ],
+  "higher": [
+   "更高",
+   "further above the ground"
+  ],
+  "very": [
+   "很，正是",
+   "emphasises degree or an exact point"
+  ],
+  "top": [
+   "顶端",
+   "the highest part"
+  ],
+  "remained": [
+   "仍然留在",
+   "stayed in a place or condition"
+  ],
+  "easily": [
+   "轻易地，舒适地",
+   "with little difficulty or discomfort"
+  ],
+  "you": [
+   "你，泛指任何人",
+   "the person being addressed, or people in general"
+  ],
+  "carry": [
+   "携带，拿",
+   "take something from one place to another"
+  ],
+  "feather": [
+   "羽毛",
+   "one of the light soft parts covering a bird"
+  ],
+  "howled": [
+   "怒号，呼啸",
+   "made a long loud cry"
+  ],
+  "horribly": [
+   "可怕地",
+   "in a very unpleasant or frightening way"
+  ],
+  "found": [
+   "发觉，发现",
+   "came to realise something"
+  ],
+  "riding": [
+   "乘坐着，在行进中",
+   "travelling while carried by something"
+  ],
+  "quite": [
+   "相当，十分",
+   "to a considerable degree"
+  ],
+  "few": [
+   "少数，几个",
+   "a small number"
+  ],
+  "whirls": [
+   "旋转，打转",
+   "quick turns in a circle"
+  ],
+  "time": [
+   "时候，某一次",
+   "a moment or an occasion"
+  ],
+  "tipped": [
+   "倾斜了",
+   "leaned to one side"
+  ],
+  "being": [
+   "在被，正在处于",
+   "shows a state or an action in progress"
+  ],
+  "rocked": [
+   "轻轻摇动",
+   "moved gently back and forth"
+  ],
+  "gently": [
+   "轻柔地",
+   "softly and with little force"
+  ],
+  "like": [
+   "像，如同",
+   "similar to someone or something"
+  ],
+  "baby": [
+   "婴儿",
+   "a very young child"
+  ],
+  "cradle": [
+   "摇篮",
+   "a small bed that can rock from side to side"
+  ],
+  "about": [
+   "四处，到处",
+   "in different parts of a place"
+  ],
+  "here": [
+   "这里",
+   "in this place"
+  ],
+  "barking": [
+   "吠叫",
+   "making the sharp sounds a dog makes"
+  ],
+  "loudly": [
+   "大声地",
+   "with a lot of sound"
+  ],
+  "waited": [
+   "等待",
+   "stayed until something happened"
+  ],
+  "happen": [
+   "发生",
+   "take place"
+  ],
+  "got": [
+   "变得，到达",
+   "reached a place or a state"
+  ],
+  "near": [
+   "接近，靠近",
+   "a short distance away"
+  ],
+  "fell": [
+   "掉下，落下",
+   "went down through the air"
+  ],
+  "thought": [
+   "以为，想",
+   "believed something was true"
+  ],
+  "soon": [
+   "不久，很快",
+   "a short time later"
+  ],
+  "sticking": [
+   "伸出，露出",
+   "extending beyond a surface"
+  ],
+  "strong": [
+   "强大的",
+   "having a lot of force"
+  ],
+  "keeping": [
+   "使保持某种状态",
+   "causing something to stay in place"
+  ],
+  "fall": [
+   "掉落",
+   "move suddenly downwards"
+  ],
+  "crept": [
+   "缓慢地爬过去",
+   "moved slowly and carefully"
+  ],
+  "ear": [
+   "耳朵",
+   "a part of the body used for hearing"
+  ],
+  "dragged": [
+   "使劲拉，拖",
+   "pulled with effort"
+  ],
+  "again": [
+   "再次，回来",
+   "once more or back to a place"
+  ],
+  "afterward": [
+   "随后，后来",
+   "after that event"
+  ],
+  "closing": [
+   "关上",
+   "moving something into a shut position"
+  ],
+  "more": [
+   "更多，另外的",
+   "an additional amount or number"
+  ],
+  "accidents": [
+   "意外，事故",
+   "unexpected events that may cause harm"
+  ],
+  "hour": [
+   "小时",
+   "a period of sixty minutes"
+  ],
+  "passed": [
+   "过去了，流逝",
+   "went by"
+  ],
+  "over": [
+   "越过，克服",
+   "across something or beyond a difficulty"
+  ],
+  "fright": [
+   "惊恐",
+   "a sudden strong feeling of fear"
+  ],
+  "lonely": [
+   "孤单的",
+   "sad because you feel alone"
+  ],
+  "shrieked": [
+   "尖啸，尖叫",
+   "made a high, piercing cry"
+  ],
+  "nearly": [
+   "几乎，差一点",
+   "almost"
+  ],
+  "became": [
+   "变得",
+   "began to be"
+  ],
+  "deaf": [
+   "听不见的",
+   "unable to hear well or at all"
+  ],
+  "wondered": [
+   "想知道，不知道",
+   "asked oneself a question"
+  ],
+  "dashed": [
+   "被猛地摔下",
+   "thrown forcefully against something"
+  ],
+  "pieces": [
+   "碎片",
+   "parts of something broken"
+  ],
+  "hours": [
+   "几个小时",
+   "periods of sixty minutes"
+  ],
+  "terrible": [
+   "可怕的",
+   "very bad or frightening"
+  ],
+  "stopped": [
+   "停止了",
+   "did not continue"
+  ],
+  "worrying": [
+   "担心，发愁",
+   "feeling anxious about a problem"
+  ],
+  "resolved": [
+   "下定决心",
+   "made a firm decision"
+  ],
+  "wait": [
+   "等待",
+   "stay until something happens"
+  ],
+  "calmly": [
+   "平静地",
+   "without panic or worry"
+  ],
+  "future": [
+   "未来",
+   "the time still to come"
+  ],
+  "bring": [
+   "带来",
+   "cause something to happen"
+  ],
+  "crawled": [
+   "手脚并用地爬",
+   "moved on hands and knees"
+  ],
+  "swaying": [
+   "来回摇晃",
+   "moving slowly from side to side"
+  ],
+  "lay": [
+   "躺下了，是 lie 的过去式",
+   "rested with the body stretched out"
+  ],
+  "followed": [
+   "跟了过去",
+   "went after someone"
+  ],
+  "beside": [
+   "在……旁边",
+   "next to someone or something"
+  ],
+  "spite": [
+   "与 in 和 of 连用表示尽管",
+   "in spite of means despite"
+  ],
+  "wailing": [
+   "哀鸣，呼号声",
+   "a long high sound like a cry"
+  ],
+  "closed": [
+   "合上，闭上",
+   "shut something"
+  ],
+  "fast": [
+   "很深地，此处形容熟睡",
+   "deeply, when talking about sleep"
+  ],
+  "asleep": [
+   "睡着的",
+   "in a state of sleep"
+  ]
+ },
+ "specific": [
+  [
+   1,
+   "had to",
+   "不得不，必须",
+   "it was necessary to"
+  ],
+  [
+   2,
+   "there were",
+   "有，存在",
+   "introduces things that existed"
+  ],
+  [
+   3,
+   "for",
+   "用来放",
+   "intended for"
+  ],
+  [
+   5,
+   "at all",
+   "一点也，丝毫",
+   "emphasises a negative idea"
+  ],
+  [
+   6,
+   "in case",
+   "以防，万一",
+   "to be prepared if something happens"
+  ],
+  [
+   7,
+   "trap door",
+   "地板上的活板门",
+   "a cover that lifts to reveal a passage through the floor"
+  ],
+  [
+   46,
+   "trap door",
+   "地板上的活板门",
+   "a cover that lifts to reveal a passage through the floor"
+  ],
+  [
+   64,
+   "trap door",
+   "地板上的活板门",
+   "a cover that lifts to reveal a passage through the floor"
+  ],
+  [
+   68,
+   "trap door",
+   "地板上的活板门",
+   "a cover that lifts to reveal a passage through the floor"
+  ],
+  [
+   8,
+   "nothing but",
+   "除了……什么也没有",
+   "only"
+  ],
+  [
+   9,
+   "in all directions",
+   "向四面八方",
+   "every way you can look"
+  ],
+  [
+   9,
+   "that",
+   "引出修饰 country 的从句",
+   "introduces more information about the land"
+  ],
+  [
+   10,
+   "with",
+   "伴有，带着",
+   "having something as a feature"
+  ],
+  [
+   11,
+   "for",
+   "因为",
+   "gives the reason for the dry colour"
+  ],
+  [
+   12,
+   "washed it away",
+   "把它冲掉了",
+   "removed it with flowing water"
+  ],
+  [
+   13,
+   "as",
+   "像……一样，构成比较",
+   "part of a comparison of equal degree"
+  ],
+  [
+   25,
+   "as",
+   "像……一样，构成比较",
+   "part of a comparison of equal degree"
+  ],
+  [
+   57,
+   "as",
+   "像……一样，构成比较",
+   "part of a comparison of equal degree"
+  ],
+  [
+   14,
+   "there",
+   "那里，在那个地方",
+   "in or to that place"
+  ],
+  [
+   57,
+   "there",
+   "那里，在那个地方",
+   "in or to that place"
+  ],
+  [
+   62,
+   "there",
+   "那里，在那个地方",
+   "in or to that place"
+  ],
+  [
+   16,
+   "taken",
+   "夺走，带走",
+   "removed something from a person"
+  ],
+  [
+   19,
+   "first",
+   "初次，刚开始",
+   "for the first time"
+  ],
+  [
+   20,
+   "that",
+   "引出前一句或前半句的结果",
+   "introduces the result of the earlier action"
+  ],
+  [
+   49,
+   "that",
+   "引出前一句或前半句的结果",
+   "introduces the result of the earlier action"
+  ],
+  [
+   70,
+   "that",
+   "引出前一句或前半句的结果",
+   "introduces the result of the earlier action"
+  ],
+  [
+   21,
+   "still",
+   "仍然",
+   "even at the time described"
+  ],
+  [
+   21,
+   "with wonder",
+   "惊奇地，疑惑地",
+   "with a feeling of surprise"
+  ],
+  [
+   24,
+   "looked",
+   "显得，看起来",
+   "seemed to have a particular quality"
+  ],
+  [
+   25,
+   "it was toto that",
+   "正是托托……",
+   "a structure that draws attention to Toto"
+  ],
+  [
+   25,
+   "saved her from",
+   "使她免于",
+   "kept her from a bad outcome"
+  ],
+  [
+   27,
+   "on either side",
+   "在两边，各在一侧",
+   "on each of the two sides"
+  ],
+  [
+   28,
+   "all day long",
+   "一整天",
+   "throughout the entire day"
+  ],
+  [
+   30,
+   "than usual",
+   "比平时",
+   "compared with what is normal"
+  ],
+  [
+   31,
+   "in her arms",
+   "被她抱在怀里",
+   "held close against her body"
+  ],
+  [
+   31,
+   "too",
+   "也",
+   "as well"
+  ],
+  [
+   32,
+   "was",
+   "接动词的 -ing 形式，表示当时正在进行",
+   "with an -ing form, shows an action in progress"
+  ],
+  [
+   58,
+   "was",
+   "接动词的 -ing 形式，表示当时正在进行",
+   "with an -ing form, shows an action in progress"
+  ],
+  [
+   66,
+   "was",
+   "接动词的 -ing 形式，表示当时正在进行",
+   "with an -ing form, shows an action in progress"
+  ],
+  [
+   34,
+   "where",
+   "在……的地方",
+   "at the place where something happened"
+  ],
+  [
+   35,
+   "there",
+   "用在 came 前，引出出现的声音",
+   "with came, introduces a new sound in the story"
+  ],
+  [
+   48,
+   "there",
+   "用在 came 前，引出出现的声音",
+   "with came, introduces a new sound in the story"
+  ],
+  [
+   36,
+   "as",
+   "正当，随着",
+   "while or at the same time as"
+  ],
+  [
+   72,
+   "as",
+   "正当，随着",
+   "while or at the same time as"
+  ],
+  [
+   36,
+   "that way",
+   "朝那个方向",
+   "in that direction"
+  ],
+  [
+   38,
+   "called",
+   "喊，叫",
+   "spoke in a loud voice"
+  ],
+  [
+   39,
+   "look after",
+   "照料，看护",
+   "take care of"
+  ],
+  [
+   42,
+   "close at hand",
+   "近在眼前",
+   "very close in time or place"
+  ],
+  [
+   44,
+   "for",
+   "向，朝着",
+   "in the direction of"
+  ],
+  [
+   45,
+   "out of",
+   "从……里面出来",
+   "from inside something"
+  ],
+  [
+   46,
+   "threw open",
+   "猛地掀开",
+   "opened with a sudden movement"
+  ],
+  [
+   47,
+   "at last",
+   "终于",
+   "finally, after waiting or trying"
+  ],
+  [
+   74,
+   "at last",
+   "终于",
+   "finally, after waiting or trying"
+  ],
+  [
+   49,
+   "lost her footing",
+   "站不稳，失去平衡",
+   "could no longer stand firmly"
+  ],
+  [
+   52,
+   "as if",
+   "好像，仿佛",
+   "compares a feeling with an imagined situation"
+  ],
+  [
+   60,
+   "as if",
+   "好像，仿佛",
+   "compares a feeling with an imagined situation"
+  ],
+  [
+   53,
+   "stood",
+   "坐落，位于",
+   "was in a particular place"
+  ],
+  [
+   53,
+   "made",
+   "使成为",
+   "caused something to become"
+  ],
+  [
+   54,
+   "still",
+   "静止的，平静的",
+   "without movement"
+  ],
+  [
+   55,
+   "higher and higher",
+   "越来越高",
+   "to a greater and greater height"
+  ],
+  [
+   56,
+   "very top",
+   "最顶端",
+   "the highest point of all"
+  ],
+  [
+   57,
+   "miles and miles",
+   "很远很远",
+   "a very long distance"
+  ],
+  [
+   58,
+   "very",
+   "很，非常",
+   "to a high degree"
+  ],
+  [
+   59,
+   "after",
+   "……之后",
+   "later than an event"
+  ],
+  [
+   60,
+   "like",
+   "像",
+   "similar to"
+  ],
+  [
+   61,
+   "like",
+   "喜欢",
+   "enjoy something"
+  ],
+  [
+   62,
+   "about",
+   "在……各处",
+   "in different parts of a place"
+  ],
+  [
+   63,
+   "quite still",
+   "一动不动",
+   "without moving at all"
+  ],
+  [
+   63,
+   "would",
+   "从过去看将要发生的事",
+   "points ahead from a time in the past"
+  ],
+  [
+   73,
+   "would",
+   "从过去看将要发生的事",
+   "points ahead from a time in the past"
+  ],
+  [
+   64,
+   "once",
+   "有一回",
+   "on one occasion"
+  ],
+  [
+   64,
+   "too near",
+   "离得太近",
+   "closer than was safe"
+  ],
+  [
+   64,
+   "at first",
+   "起先",
+   "at the beginning"
+  ],
+  [
+   71,
+   "at first",
+   "起先",
+   "at the beginning"
+  ],
+  [
+   65,
+   "sticking up",
+   "向上露出",
+   "extending upwards above the surface"
+  ],
+  [
+   66,
+   "for",
+   "因为，原因是",
+   "introduces an explanation"
+  ],
+  [
+   66,
+   "keeping him up",
+   "把它托住，不让它落下",
+   "holding him in the air"
+  ],
+  [
+   66,
+   "so that",
+   "让……，以便，引出结果或目的",
+   "introduces a result or purpose"
+  ],
+  [
+   68,
+   "so that",
+   "让……，以便，引出结果或目的",
+   "introduces a result or purpose"
+  ],
+  [
+   67,
+   "by the ear",
+   "抓住它的耳朵",
+   "holding it by its ear"
+  ],
+  [
+   68,
+   "no more",
+   "不再有",
+   "not any further"
+  ],
+  [
+   69,
+   "hour after hour",
+   "一小时又一小时",
+   "for many hours in a row"
+  ],
+  [
+   69,
+   "passed away",
+   "流逝，指时间过去",
+   "went by, referring to time"
+  ],
+  [
+   69,
+   "got over",
+   "从……中恢复，克服",
+   "recovered from"
+  ],
+  [
+   70,
+   "all about her",
+   "在她四周",
+   "everywhere around her"
+  ],
+  [
+   71,
+   "if",
+   "是否",
+   "whether something might happen"
+  ],
+  [
+   71,
+   "dashed to pieces",
+   "摔得粉碎",
+   "broken apart by a violent impact"
+  ],
+  [
+   71,
+   "would",
+   "可能会",
+   "expresses something she thought might happen"
+  ],
+  [
+   74,
+   "over",
+   "穿过，沿着……表面",
+   "across the surface of"
+  ],
+  [
+   74,
+   "lay down",
+   "躺下来",
+   "moved into a resting position"
+  ],
+  [
+   75,
+   "lay down",
+   "躺下来",
+   "moved into a resting position"
+  ],
+  [
+   76,
+   "in spite of",
+   "尽管",
+   "despite something that might have prevented it"
+  ],
+  [
+   76,
+   "fell fast asleep",
+   "沉沉睡去",
+   "went into a deep sleep"
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="session" content="@@TOKEN@@">
+<title>霓语 · 电脑配音</title>
+<link rel="icon" href="/cat.png">
+<link rel="stylesheet" href="/ui.css">
+<script src="/ui.js" defer></script>
+</head>
+<body>
+<header><div class="logo" aria-hidden="true"><img src="/cat.png" alt="" width="39" height="39"></div><span id="brand">霓语 <i>NEONLEX</i></span><span class="divider"></span><span id="product" data-en="Voice studio">电脑配音</span><div class="fill"></div><button id="lang">English</button><button id="quit" data-en="Quit">退出</button></header>
+<main>
+<div class="intro"><div><span class="local"><i></i><span data-en="Local model">本机模型</span> · <b id="modelName">Qwen3-TTS 0.6B</b></span>
+<h1 data-en="Listen to your own English texts">给你的英文读物配音</h1>
+<p data-en="Take your audiobook to NEONLEX on your phone to listen, look up words and follow along.">导出到手机，在霓语里边听、边查词、边跟读。</p></div></div>
+<div class="desk">
+<section class="writer">
+<div class="bar"><h2 data-en="Script">英文原稿</h2><button id="example" data-en="Try an example">填入示例</button><button id="file" data-en="Open TXT">打开 TXT</button><input id="upload" type="file" accept=".txt,text/plain,.md" hidden></div>
+<label for="title" data-en="Title">读物标题</label>
+<input type="text" id="title" maxlength="100" autocomplete="off" placeholder="可留空" data-placeholder="Optional">
+<label for="text" data-en="Text">英文正文</label>
+<textarea id="text" lang="en" spellcheck="false" autocomplete="off" maxlength="9000" placeholder="粘贴文章，或填入示例试听。用换行来指定停顿。" data-placeholder="Paste English here, or try the example. Use a line break to start a new clip."></textarea>
+<div class="counter"><span id="limitNote"></span><span><b id="length">0</b> / <span id="limit">3000</span></span></div>
+<div id="engines" role="group" hidden>
+<button id="fast" aria-pressed="false"><strong data-en="Quick reading">快速朗读</strong><span>Kokoro</span></button>
+<button id="express" aria-pressed="true"><strong data-en="Expressive">大模型配音</strong><span>Qwen3-TTS</span></button>
+</div>
+<fieldset><legend data-en="Narrator">朗读音色</legend>
+<div class="speakers speed-voices" id="quickVoices" hidden>
+<label><input type="radio" name="voice" value="Heart"><span>Heart<small data-en="Warm">温和女声</small></span></label>
+<label><input type="radio" name="voice" value="Michael"><span>Michael<small data-en="Deep">沉稳男声</small></span></label>
+<label><input type="radio" name="voice" value="Bella"><span>Bella<small data-en="Bright">明亮女声</small></span></label>
+<label><input type="radio" name="voice" value="Fenrir"><span>Fenrir<small data-en="Lively">轻快男声</small></span></label>
+</div>
+<div class="speakers" id="largeVoices">
+<label><input type="radio" name="voice" value="Aiden" checked><span>Aiden<small data-en="Clear">清晰柔和</small></span></label>
+<label><input type="radio" name="voice" value="Ryan"><span>Ryan<small data-en="Expressive">自然对话</small></span></label>
+<label><input type="radio" name="voice" value="Vivian"><span>Vivian<small data-en="Bright">明亮女声</small></span></label>
+</div></fieldset>
+<button class="primary" id="create" data-en="Generate speech">生成配音</button>
+<p class="note" id="modeHelp"></p>
+</section>
+<section class="mix">
+<div id="deck">
+<div class="bar"><span id="source">NEONLEX Studio</span><div class="fill"></div><span id="time">00:00</span></div>
+<div class="player"><button id="play" disabled aria-label="播放全部"><svg viewBox="0 0 22 22" aria-hidden="true"><path id="playicon" d="M6 3L19 11L6 19Z"/></svg></button>
+<div class="fill"><canvas id="wave" height="116" width="900" aria-hidden="true"></canvas><input id="position" type="range" min="0" max="1000" value="0" disabled aria-label="播放进度"></div>
+<button id="speed">1×</button></div><div id="line" lang="en"></div>
+</div>
+<div id="status" role="status"><span id="message"></span><progress value="0" max="1"></progress></div>
+<div class="bar"><h2 data-en="Review clips">逐句试听</h2><span class="fill"></span><button id="resume" hidden data-en="Resume">继续配音</button><button id="stop" hidden data-en="Stop">停止生成</button><button id="clear" disabled data-en="Clear">清空</button></div>
+<div id="tracks" tabindex="0" aria-label="试听列表"></div>
+<div id="exports"><button id="book" class="primary" disabled data-en="NEONLEX book · WBA">导出配音读物</button><button id="mp3" disabled>MP3</button><button id="wav" disabled>WAV</button></div>
+<p class="note" data-en="Open your .wba in NEONLEX under Read → Add a book. Keep the original to restore the audio.">把 .wba 文件传到手机，在霓语 的「阅读 → 添加读物」中打开。换机请保留原件。</p>
+</section></div>
+<footer><div data-en="Local processing. Export before leaving. Audio is cleared on exit or after 30 minutes without activity.">原文仅在本机处理。退出或闲置 30 分钟会清空配音，请先导出。</div><span id="device"></span></footer>
+</main><dialog id="correct" aria-labelledby="edit-title">
+  <div class="edit-top"><h2 id="edit-title" data-en="Edit pronunciation">改读法</h2><button type="button" id="cancel-edit" data-en="Close">关闭</button></div>
+  <p id="original" lang="en"></p>
+  <label for="spoken" data-en="What the voice should say">朗读稿</label>
+  <textarea id="spoken" lang="en" aria-describedby="edit-hint edit-error" spellcheck="false" rows="4" maxlength="280"></textarea>
+  <p id="edit-hint" class="note" data-en="Spell out a name, number or abbreviation. For example, change Dr. to Doctor. The original text stays on screen and in the exported book.">可以展开姓名、数字或缩写，例如把 Dr. 写成 Doctor。只改声音，字幕和导出的配音书保留原文。</p>
+  <p id="edit-error" role="alert"></p>
+  <div class="edit-tools"><button type="button" id="reset-reading" data-en="Use original">填入原文</button><button type="button" id="revert" data-en="Undo last take">撤回上次重配</button>
+  <button type="button" id="apply-edit" class="primary" data-en="Retake clip">重配这句</button></div>
+</dialog>
+<div id="alert" role="alert" hidden></div>
+</body></html>

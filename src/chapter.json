@@ -1,0 +1,625 @@
+{
+ "book": "pride",
+ "index": 0,
+ "actors": {
+  "N": "Aiden",
+  "M": "Ryan",
+  "D": "Vivian"
+ },
+ "parts": [
+  [
+   "austen-00",
+   0,
+   "N"
+  ],
+  [
+   "austen-01",
+   1,
+   "N"
+  ],
+  [
+   "austen-02",
+   1,
+   "N"
+  ],
+  [
+   "austen-03",
+   2,
+   "D"
+  ],
+  [
+   "austen-04",
+   2,
+   "N"
+  ],
+  [
+   "austen-05",
+   2,
+   "D"
+  ],
+  [
+   "austen-06",
+   3,
+   "N"
+  ],
+  [
+   "austen-07",
+   4,
+   "D"
+  ],
+  [
+   "austen-08",
+   4,
+   "N"
+  ],
+  [
+   "austen-09",
+   4,
+   "D"
+  ],
+  [
+   "austen-10",
+   5,
+   "N"
+  ],
+  [
+   "austen-11",
+   6,
+   "D"
+  ],
+  [
+   "austen-12",
+   6,
+   "N"
+  ],
+  [
+   "austen-13",
+   7,
+   "M"
+  ],
+  [
+   "austen-14",
+   8,
+   "N"
+  ],
+  [
+   "austen-15",
+   9,
+   "D"
+  ],
+  [
+   "austen-16",
+   9,
+   "D"
+  ],
+  [
+   "austen-17",
+   9,
+   "D"
+  ],
+  [
+   "austen-18",
+   10,
+   "M"
+  ],
+  [
+   "austen-19",
+   11,
+   "D"
+  ],
+  [
+   "austen-20",
+   12,
+   "M"
+  ],
+  [
+   "austen-21",
+   13,
+   "D"
+  ],
+  [
+   "austen-22",
+   13,
+   "D"
+  ],
+  [
+   "austen-23",
+   13,
+   "D"
+  ],
+  [
+   "austen-24",
+   14,
+   "M"
+  ],
+  [
+   "austen-25",
+   15,
+   "D"
+  ],
+  [
+   "austen-26",
+   15,
+   "N"
+  ],
+  [
+   "austen-27",
+   15,
+   "D"
+  ],
+  [
+   "austen-28",
+   15,
+   "D"
+  ],
+  [
+   "austen-29",
+   16,
+   "M"
+  ],
+  [
+   "austen-30",
+   17,
+   "D"
+  ],
+  [
+   "austen-31",
+   17,
+   "D"
+  ],
+  [
+   "austen-32",
+   18,
+   "M"
+  ],
+  [
+   "austen-33",
+   18,
+   "M"
+  ],
+  [
+   "austen-34",
+   18,
+   "M"
+  ],
+  [
+   "austen-35",
+   19,
+   "D"
+  ],
+  [
+   "austen-36",
+   19,
+   "D"
+  ],
+  [
+   "austen-37",
+   19,
+   "D"
+  ],
+  [
+   "austen-38",
+   20,
+   "M"
+  ],
+  [
+   "austen-39",
+   21,
+   "D"
+  ],
+  [
+   "austen-40",
+   22,
+   "M"
+  ],
+  [
+   "austen-41",
+   23,
+   "D"
+  ],
+  [
+   "austen-42",
+   23,
+   "D"
+  ],
+  [
+   "austen-43",
+   23,
+   "D"
+  ],
+  [
+   "austen-44",
+   23,
+   "D"
+  ],
+  [
+   "austen-45",
+   24,
+   "M"
+  ],
+  [
+   "austen-46",
+   24,
+   "M"
+  ],
+  [
+   "austen-47",
+   24,
+   "M"
+  ],
+  [
+   "austen-48",
+   24,
+   "M"
+  ],
+  [
+   "austen-49",
+   25,
+   "D"
+  ],
+  [
+   "austen-50",
+   25,
+   "D"
+  ],
+  [
+   "austen-51",
+   25,
+   "D"
+  ],
+  [
+   "austen-52",
+   26,
+   "M"
+  ],
+  [
+   "austen-53",
+   26,
+   "N"
+  ],
+  [
+   "austen-54",
+   26,
+   "M"
+  ],
+  [
+   "austen-55",
+   26,
+   "M"
+  ],
+  [
+   "austen-56",
+   27,
+   "D"
+  ],
+  [
+   "austen-57",
+   27,
+   "D"
+  ],
+  [
+   "austen-58",
+   27,
+   "D"
+  ],
+  [
+   "austen-59",
+   28,
+   "M"
+  ],
+  [
+   "austen-60",
+   28,
+   "M"
+  ],
+  [
+   "austen-61",
+   28,
+   "M"
+  ],
+  [
+   "austen-62",
+   28,
+   "M"
+  ],
+  [
+   "austen-63",
+   29,
+   "D"
+  ],
+  [
+   "austen-64",
+   30,
+   "M"
+  ],
+  [
+   "austen-65",
+   31,
+   "D"
+  ],
+  [
+   "austen-66",
+   32,
+   "M"
+  ],
+  [
+   "austen-67",
+   33,
+   "N"
+  ],
+  [
+   "austen-68",
+   33,
+   "N"
+  ],
+  [
+   "austen-69",
+   33,
+   "N"
+  ],
+  [
+   "austen-70",
+   33,
+   "N"
+  ],
+  [
+   "austen-71",
+   33,
+   "N"
+  ],
+  [
+   "austen-72",
+   33,
+   "N"
+  ]
+ ],
+ "scenes": [
+  [
+   0,
+   "名句开场",
+   "The opening claim"
+  ],
+  [
+   3,
+   "新邻居的消息",
+   "News from Mrs Long"
+  ],
+  [
+   15,
+   "庄园租给了谁",
+   "The new tenant"
+  ],
+  [
+   24,
+   "太太的盘算",
+   "Mrs Bennet’s plan"
+  ],
+  [
+   39,
+   "该由谁先登门",
+   "A matter of etiquette"
+  ],
+  [
+   49,
+   "偏爱哪位女儿",
+   "A favourite daughter"
+  ],
+  [
+   56,
+   "老朋友的玩笑",
+   "Mr Bennet’s old friends"
+  ],
+  [
+   67,
+   "夫妻二人小传",
+   "The couple in a nutshell"
+  ]
+ ],
+ "questions": [
+  {
+   "at": 5,
+   "q": [
+    "What has happened to Netherfield Park?",
+    "尼日斐庄园有什么新消息？"
+   ],
+   "options": [
+    [
+     "It has been rented out.",
+     "它已经租出去了。"
+    ],
+    [
+     "It has been sold to Mr Bennet.",
+     "班纳特先生买下了它。"
+    ],
+    [
+     "It has been turned into a public park.",
+     "它改成了公共公园。"
+    ]
+   ],
+   "why": [
+    "Here, let means rented out. Mr Bingley will live on the estate.",
+    "这里的 let 指出租。宾利先生将入住这座庄园。"
+   ],
+   "key": 0,
+   "evidence": [
+    5
+   ],
+   "target": [
+    "let",
+    "出租给别人",
+    "rented out to someone"
+   ]
+  },
+  {
+   "at": 28,
+   "q": [
+    "Why is Mrs Bennet so interested in Bingley?",
+    "班纳特太太为什么对宾利这么感兴趣？"
+   ],
+   "options": [
+    [
+     "She needs a tenant for her house.",
+     "她要找人租她的房子。"
+    ],
+    [
+     "She hopes he will marry one of her daughters.",
+     "她希望他娶自己的一个女儿。"
+    ],
+    [
+     "She wants him to employ her husband.",
+     "她想让他雇用自己的丈夫。"
+    ]
+   ],
+   "why": [
+    "She imagines a match before she has even met him. “Them” refers to her daughters.",
+    "她还没见到宾利就想到了婚事。这里的 them 指她的女儿们。"
+   ],
+   "key": 1,
+   "evidence": [
+    28
+   ],
+   "target": [
+    "marrying",
+    "与某人结婚",
+    "becoming someone’s husband or wife"
+   ]
+  },
+  {
+   "at": 44,
+   "q": [
+    "Why does she insist that her husband visit first?",
+    "她为什么坚持要丈夫先去拜访？"
+   ],
+   "options": [
+    [
+     "He has to sign the lease.",
+     "他得去签租约。"
+    ],
+    [
+     "Mrs Long has already invited him.",
+     "朗太太已经邀请他了。"
+    ],
+    [
+     "She thinks her family cannot visit until he has.",
+     "她认为丈夫先去，她们才方便登门。"
+    ]
+   ],
+   "why": [
+    "Follow the condition at the end of the sentence. Her visit depends on his.",
+    "听句尾的条件。按太太的说法，丈夫不先去，她们就没法去。"
+   ],
+   "key": 2,
+   "evidence": [
+    44
+   ],
+   "target": [
+    "impossible",
+    "不可能的",
+    "not able to happen or be done"
+   ]
+  },
+  {
+   "at": 55,
+   "q": [
+    "What does Mr Bennet admire in Lizzy?",
+    "班纳特先生欣赏莉齐哪一点？"
+   ],
+   "options": [
+    [
+     "Her quick mind.",
+     "她的机敏。"
+    ],
+    [
+     "Her skill at dancing.",
+     "她的舞技。"
+    ],
+    [
+     "Her good looks.",
+     "她的美貌。"
+    ]
+   ],
+   "why": [
+    "Quickness here means a lively intelligence. He gives her more credit than her sisters.",
+    "这里的 quickness 指悟性和机敏。他觉得莉齐比姐妹们更聪慧。"
+   ],
+   "key": 0,
+   "evidence": [
+    55
+   ],
+   "target": [
+    "quickness",
+    "机敏，悟性",
+    "the ability to understand and respond quickly"
+   ]
+  },
+  {
+   "at": 61,
+   "q": [
+    "Who are Mr Bennet’s “old friends”?",
+    "班纳特先生说的“老朋友”是谁？"
+   ],
+   "options": [
+    [
+     "The family at Netherfield.",
+     "尼日斐庄园的一家人。"
+    ],
+    [
+     "His wife’s nerves.",
+     "太太常挂在嘴边的神经。"
+    ],
+    [
+     "Sir William and Lady Lucas.",
+     "卢卡斯爵士夫妇。"
+    ]
+   ],
+   "why": [
+    "He jokingly treats a familiar complaint as a person he has known for years. Listen to the two lines together.",
+    "他把多年听惯的抱怨说成老相识。把前后两句连起来，听听他的打趣。"
+   ],
+   "key": 1,
+   "evidence": [
+    60,
+    61
+   ],
+   "target": [
+    "old friends",
+    "老朋友，这里指太太常说的神经",
+    "longstanding friends, here a joke about Mrs Bennet’s nerves"
+   ]
+  },
+  {
+   "at": 72,
+   "q": [
+    "What does the narrator call the main purpose of Mrs Bennet’s life?",
+    "旁白说班纳特太太一生的头等大事是什么？"
+   ],
+   "options": [
+    [
+     "Learning all the neighbourhood news.",
+     "打听所有邻里新闻。"
+    ],
+    [
+     "Managing a country estate.",
+     "管理一座乡下庄园。"
+    ],
+    [
+     "Finding husbands for her daughters.",
+     "让女儿们都嫁出去。"
+    ]
+   ],
+   "why": [
+    "The narrator separates her main aim from what she does for comfort. Business here means her main concern.",
+    "旁白把她一生的大事和消遣分开了。这里的 business 是她最在意的事情。"
+   ],
+   "key": 2,
+   "evidence": [
+    72
+   ],
+   "target": [
+    "business",
+    "头等大事，主要目标",
+    "the main purpose of her life"
+   ]
+  }
+ ]
+}

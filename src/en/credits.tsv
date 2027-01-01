@@ -1,0 +1,12 @@
+Wordbay Dictionary and Graded Vocabulary · Fifth edition
+We selected these words and examples for self-study and exam preparation. They are independent of official syllabuses and exam providers. You can study definitions, phrases, examples, usage notes and audio offline.
+Word lists and meanings
+Wordbay covers 36 primary topics, English definitions, phrases, examples, 80 sets of easily confused words, 200 usage comparisons and 256 contexts for 73 common words. It includes 12,585 distinct book headwords, 971 extra words and 132 expressions. Some entries include a second sense. Examples may cover several headwords. Other lists use ECDICT tags (zk, gk, cet4, cet6, ielts and toefl), frequencies and forms. We removed some plurals, proper names and repeated items, then added school, technology, social and academic vocabulary. Meanings may vary by level. Original CSV Git ID 0e527e22e0e0d22f012b0ed251a8dddd5891773b.
+TEM-8
+We selected, reordered and supplemented the open TEM-8 list to create 3,500 advanced items, then added 5,000 university review items. We share the adapted TEM-8 list under the same CC BY-SA 4.0 license. Original word file Git ID 8071f1691b62d9ef95e835b581af1e8cb60d4892.
+Audio and synthesis
+Wordbay prepared the US English examples with the Kokoro-82M model and the af_heart and am_michael voices. We adapted the eSpeak NG phoneme drafts for each sense, stress pattern and weak form in words, sentences and thought groups. Waveforms represent actual synthetic audio. Pronunciation varies by region and speaker.
+On-device speech uses Kitten TTS Nano 0.8 INT8 with one voice. Wordbay supplies text processing, pronunciation rules, pauses, phrasing and level control. It stores the model and voice in blocks for offline use. The device must support WebAssembly SIMD and Workers. Local synthesis keeps input on this device and stores generated audio only for this session. Your chosen system voice may use an online service.
+The runtime uses a bundled loader with automatic downloads disabled. Processing is single-threaded. See the model and library licenses below.
+US transcriptions
+We adapted en_US data from ipa-dict to use familiar IPA, length and stress marks. The primary transcription describes a common reading. Some entries give alternatives. System voices may pronounce the same word differently.

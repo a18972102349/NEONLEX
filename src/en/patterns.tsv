@@ -1,0 +1,24 @@
+Size	Drink	Order a {0} {1} to take away.	Put the size before the drink and finish with “to go.”
+Recipient	Budget	Buy flowers for {0}. Spend at most {1} dollars.	The first “for” belongs to “looking for.” The second identifies the recipient.
+Weight	Fruit	Ask for {0} pounds of {1}.	Use the plural unit followed by “of” and the fruit.
+Reader	Type	Ask about a {1} for {0}.	Name the type of book first, then say who will read it.
+Day	Time	Suggest meeting at the beach on {0} at about {1}.	Use “around” for an approximate time and “on” for a day.
+Bread	Rolls	Order a loaf of {0} bread and {1} rolls.	A loaf is a unit. Put the type of bread after “of.”
+From	To	Ask about a direct train from {0} to {1}.	Name the origin after “from” and the destination after “to.”
+Baggage	Seat	Check {0} and ask for {1}.	Make the seat request politely with “Could I have…?”
+Surname	Service	Your booking is under {0}. Check if the price covers {1}.	Use “under” before the name and “included” for the service.
+Problem	Send to	You cannot open {0}. Ask for the file to be sent to {1}.	Use “instead” at the end to propose an alternative.
+Day	Time	Suggest moving the meeting to {0} at {1} in the afternoon.	Use “for” before the new date and “at” before the time.
+Dish	Extra	Ask to split {0}. Have the {1} served separately.	“On the side” means served separately from the food.
+Clothing	Problem	Ask to exchange a {0} that is too {1}.	Be specific about the fit. Use “too” before the adjective.
+City	Deadline	Mail a package to {0}. Ask if it can arrive by {1}.	“By” tells the clerk the latest acceptable arrival.
+Bikes	Duration	Ask to hire {0} for {1}.	Use “for” before the length of the rental.
+Turn at	Destination	Tell a visitor to turn left at {0}. The {1} faces the bank.	Use “at” for a turning point and “across from” for the landmark opposite.
+Years	Field	Tell the interviewer about your {0} years in {1}.	Put “of” before “experience” and “in” before the field.
+Time	Contact	Tell your team you will check with {1} {0}.	Place the person after “with” and the time at the end.
+Place	Interest	You just moved to {0}. Ask about {1}.	Add a short question about a shared interest.
+When	Hobby	Say when you became interested in {1}. The time was {0}.	Use “got into” with the activity and add the time at the end.
+When	Film type	Invite a friend to see {1} {0}.	After “feel like,” use the -ing form of the action.
+Day	Time	Suggest practising tennis together {0} at {1}.	Use “at” before a clock time.
+Day	Meal	Invite someone to your home on {0} for {1}.	Use “for” before the meal and “on” before the day.
+Your task	Their task	Offer to handle {0} and ask your friend to help {1}.	Use “take care of” for your part of the work.

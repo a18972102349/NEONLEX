@@ -1,0 +1,22 @@
+# Exclude per-device model weights, runtime files and Python bytecode
+__pycache__/
+*.py[cod]
+companion/models/
+companion/runtime/
+*.wbv
+*.wba
+!voice/A-Little-Time.wba
+
+# Build outputs and local-only signing configuration
+/build/
+/dist/*
+!/dist/voice/
+!/dist/voice/**
+*.jks
+*.keystore
+*.p12
+*.pem
+*.apk
+.env
+.env.*
+node_modules/

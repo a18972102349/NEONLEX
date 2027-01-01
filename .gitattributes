@@ -1,0 +1,8 @@
+# Some model blocks contain only text bytes. Preserve every byte of a packed resource.
+* text=auto eol=lf
+*.bin binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary

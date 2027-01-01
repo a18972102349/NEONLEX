@@ -1,0 +1,192 @@
+to go|Can I get this soup _?|这份汤能打包带走吗？|One slice of pie _, please.|请把一块派打包带走。
+latte|My sister always orders a _ after lunch.|我姐姐午饭后总会点杯拿铁。|She ordered a _ with a little honey.|她点了一杯加了点蜂蜜的拿铁。
+iced|Would you prefer hot or _ tea?|你想喝热茶还是冰茶？|A glass of _ lemonade sounds perfect.|来杯加冰的柠檬水再好不过了。
+medium|Could I have a _ basket of fries?|我能要一份中份的薯条吗？|Do you have this sweater in a _ size?|这件毛衣有中号吗？
+oat milk|We make our smoothies with _.|我们用燕麦奶做果昔。|Could you make my tea with _ today?|今天能给我的茶加燕麦奶吗？
+extra|The hotel charges _ for breakfast.|酒店的早餐要额外收费。|It costs _ to bring a bike on the ferry.|把自行车带上渡轮需要另付费。
+receipt|Keep the _ in case you need to return the shirt.|留着小票，以防你需要退这件衬衫。|The cashier put the _ in my bag.|收银员把小票放进了我的袋子。
+decaf|Do these beans come in a _ version?|这种咖啡豆有脱咖啡因的版本吗？|I switched to _ coffee in the evenings.|我晚上改喝脱咖啡因咖啡了。
+gift|We chose a small _ for our host.|我们给东道主挑了一份小礼物。|What would make a good _ for a new neighbor?|送新邻居什么礼物合适呢？
+bunch|There's a _ of keys on the desk.|书桌上有一串钥匙。|We picked a _ of wildflowers by the road.|我们在路边采了一束野花。
+tulip|A single red _ grew beside the gate.|大门边长出了一枝红色郁金香。|There was one white _ left in the vase.|花瓶里还剩一枝白色郁金香。
+budget|The hotel is over our _.|这家酒店超出了我们的预算。|We need a smaller venue to stay within our _.|我们需要更小的场地才能控制在预算内。
+including|Six people are coming, _ me.|包括我在内有六个人要来。|The walk takes an hour, _ a short break.|全程走一小时，包括一次短暂休息。
+wrap|Could you _ the book as a gift?|能帮我把这本书包装成礼物吗？|Could you _ the vase in something soft?|你能用柔软的东西把花瓶包起来吗？
+ribbon|She tied her hair back with a green _.|她用一条绿色丝带把头发扎了起来。|A red _ held the letters together.|一条红丝带把这些信扎在了一起。
+deliver|Do you _ groceries to this area?|你们往这一带配送食品杂货吗？|Can the store _ the sofa this weekend?|商店周末能把沙发送来吗？
+pound|We need half a _ of butter for the cake.|做这个蛋糕要半磅黄油。|The recipe calls for a _ of tomatoes.|食谱需要一磅番茄。
+sample|The shop sent a free _ of the new tea.|店家寄了一份新茶的免费试喝装。|The baker gave each of us a small _.|面包师给了我们每人一小份试吃品。
+ripe|The pears won't be _ until Friday.|这些梨要到周五才会熟。|These avocados should be _ by tomorrow.|这些牛油果明天应该就熟了。
+firm|Choose an apple that feels _ and heavy.|选一个摸起来紧实又沉甸甸的苹果。|The pears were sweet but still _.|这些梨味道甜，口感仍然很硬实。
+basket|Please leave your shopping _ by the door.|请把购物篮放在门边。|There was a _ of clean towels by the pool.|泳池边有一篮干净毛巾。
+in total|There were twelve chairs _.|椅子一共有十二把。|How many guests are coming _?|一共会来多少位客人？
+cash|I left my card at home, so I'll pay in _.|我把卡落在家里了，所以付现金。|I have some _ if the machine is broken.|如果机器坏了，我这里有些现金。
+change|I paid with a twenty and got five dollars in _.|我付了二十美元，找回五美元零钱。|Count your _ before you leave the counter.|离开柜台前数一数找回的零钱。
+recommend|Can you _ a quiet restaurant near here?|你能推荐这附近一家安静的餐厅吗？|Which course would you _ for my son?|你会给我儿子推荐哪门课？
+novel|She finished the whole _ on the train.|她在火车上看完了整部小说。|Her new _ is about two sisters at sea.|她的新小说讲的是两姐妹在海上的故事。
+mystery|The story starts with a strange _.|故事由一个奇怪的谜团开始。|We watched a _ set in a mountain village.|我们看了一部以山村为背景的悬疑片。
+paperback|I'll wait until the book comes out in _.|我会等到这本书出平装版。|This dictionary is only available in _.|这本词典只出平装版。
+copy|Please give each student a _ of the map.|请给每位学生发一份地图。|There's a _ of the menu by the door.|门旁有一份菜单。
+in stock|Are the blue shoes still _?|蓝色的鞋还有现货吗？|Will the smaller size be back _ soon?|小一号的近期会重新有货吗？
+order|We need to _ more paper for the office.|办公室需要再订购一些纸。|Shall we _ another box of envelopes?|我们再订一箱信封好吗？
+pick up|Can you _ the tickets before the show?|你能在演出前取票吗？|I'll _ the cake on my way home.|我会在回家路上去取蛋糕。
+picnic|It started raining halfway through our _.|野餐进行到一半就下雨了。|We had a _ under the apple trees.|我们在苹果树下吃了顿野餐。
+forecast|What's the _ for the weekend?|周末的天气预报怎么说？|According to the _, it may snow tonight.|据天气预报说，今晚可能下雪。
+pier|A fishing boat was tied to the _.|一艘渔船系在码头边。|The ferry leaves from the _ beside the market.|渡船从市集旁的码头出发。
+around|Dinner should be ready _ seven.|晚餐应该七点左右就好。|The guests started arriving _ six.|客人大约六点开始陆续到达。
+blanket|There's an extra _ in the closet.|衣柜里还有一条备用毯子。|Could you get me another _ for the bed?|可以再拿一条盖在床上的毯子给我吗？
+pack|I need to _ my suitcase tonight.|我今晚需要收拾行李箱。|Don't forget to _ a raincoat.|别忘了把雨衣装进行李。
+spot|Is this a good _ to take a photo?|这里是拍照的好地方吗？|We found a quiet _ to read by the lake.|我们在湖边找到一个安静的地方看书。
+shade|We parked the car in the _.|我们把车停在了阴凉处。|The trees provide _ in the afternoon.|下午树木能遮出一片阴凉。
+loaf|One _ of bread should be enough for four people.|一条面包应该够四个人吃。|She baked a _ of bread for her neighbor.|她给邻居烤了一条面包。
+contain|Does this sauce _ any dairy products?|这种酱汁含乳制品吗？|Does this drink _ sugar?|这款饮料含糖吗？
+plain|Would you like strawberry yogurt or _ yogurt?|你想要草莓酸奶还是原味酸奶？|Can I have the _ rice without sauce?|能给我不加酱汁的原味米饭吗？
+slice|Can you _ an apple for the salad?|你能切一个苹果做沙拉吗？|Could you _ the tomatoes for the sandwiches?|你能把做三明治的番茄切片吗？
+roll|The soup comes with a small bread _.|这份汤配一个小圆面包。|I saved one bread _ for the train ride.|我留了一个小圆面包坐火车时吃。
+warm|The towels are still _ from the dryer.|毛巾从烘干机拿出来还有余温。|The soup was still _ when I got home.|我到家时汤还是温热的。
+fresh|We buy _ vegetables every morning.|我们每天早上买新鲜蔬菜。|They bring in _ fish from the harbor every day.|他们每天从港口运来新鲜的鱼。
+that's all|One ticket, please. Yes, _.|请给我一张票。对，就这些。|Just a glass of water. Thanks, _.|只要一杯水。谢谢，就这些。
+platform|We waited on the wrong _ for ten minutes.|我们在错误的站台上等了十分钟。|There's a small café at the end of the _.|站台尽头有一家小咖啡馆。
+direct|Is there a _ flight from here to Rome?|这里有直飞罗马的航班吗？|The hotel offers a _ shuttle to the airport.|酒店提供直达机场的班车。
+change|Do we need to _ buses downtown?|我们需要在市中心换乘公交车吗？|You'll have to _ at the next station.|你得在下一站换乘。
+arrive|The guests will _ in an hour.|客人们一小时后到达。|What time does the last ferry _?|最后一班渡轮几点到达？
+on time|The meeting started exactly _.|会议准时开始了。|Did your package arrive _?|你的包裹准时到了吗？
+ticket|You can show your concert _ on your phone.|你可以用手机出示演唱会门票。|Keep your _ until you leave the station.|请留好车票，直到出站。
+one-way|She paid for a _ ferry ticket.|她买了一张单程船票。|How much is a _ bus fare to the coast?|去海边的巴士单程票价是多少？
+get off|Let me know when it's time to _ the train.|该下火车的时候告诉我。|Do we _ before or after the bridge?|咱们过桥前下车还是过桥后下车？
+passport|My _ expires next spring.|我的护照明年春天到期。|I need to renew my _ before the trip.|旅行前我要换发护照。
+aisle|The rice is in the next _ at the supermarket.|米在超市的下一条过道里。|The flight attendant walked down the _ with a cart.|乘务员推着小车沿过道走来。
+suitcase|There's a red tag on my _.|我的行李箱上有个红色标签。|I borrowed a small _ for the weekend.|我借了一个小行李箱周末用。
+carry-on|My laptop is in my _.|我的笔记本电脑在随身行李里。|Will this camera fit in your _?|这台相机能装进你的随身行李吗？
+boarding pass|I saved my _ on my phone.|我把登机牌存在手机里了。|I dropped my _ at the security checkpoint.|我把登机牌掉在安检口了。
+gate|The screen says our _ has changed.|屏幕显示我们的登机口变了。|Let's meet at the _ after lunch.|午饭后在登机口碰面吧。
+boarding|We have twenty minutes before _.|登机前我们还有二十分钟。|They announced a new time for _.|他们宣布了新的登机时间。
+delayed|The last train was _ by heavy snow.|末班车因大雪而延误了。|Our ferry was _ because of fog.|我们的渡轮因雾延误了。
+check in|Can I leave my bags here before I _?|我能在办理入住前把行李放在这里吗？|Which desk do I go to when I _?|办理入住时我该去哪个柜台？
+reservation|We have a dinner _ for six people.|我们订了六人晚餐的位子。|Could you find my _ under the name Park?|可以查一下我用 Park 这个姓做的预订吗？
+double room|How much is a _ with a sea view?|有海景的大床房多少钱？|Can we upgrade to a _ with a balcony?|我们能升级到带阳台的大床房吗？
+included|Are drinks _ in the ticket price?|票价里包含饮料吗？|Towels are _ in the rental fee.|租金里包含毛巾。
+serve|Does this café _ hot food?|这家咖啡馆供应热食吗？|Do they _ dinner on the terrace?|他们在露台供应晚餐吗？
+downstairs|The elevator is broken, so let's walk _.|电梯坏了，我们走下楼吧。|I left my umbrella _ near the front door.|我把伞落在楼下前门附近了。
+check out|Shall we _ of the hotel before breakfast?|我们要在早餐前办理退房吗？|Can I leave my suitcase here after I _?|退房后我能把行李箱留在这里吗？
+by noon|Please send me the final list _ on Friday.|请最迟在周五中午把最终名单发给我。|The room should be ready _ today.|房间最迟今天中午应该能准备好。
+attachment|The invitation is in the second _.|邀请函在第二个附件里。|The form is in the _ at the bottom of my email.|表格在我邮件底部的附件里。
+link|Click the _ to join the video call.|点击链接加入视频通话。|Could you add a _ to the booking page?|能加一个通往预订页面的链接吗？
+instead|The train was full, so we took a bus _.|火车已经坐满了，所以我们改坐公交车。|The shop was closed, so I ordered online _.|店关门了，所以我改在网上下单。
+permission|Ask for _ before you take a photo.|拍照前先征得许可。|May I have your _ to share this story?|可以得到你的许可来分享这个故事吗？
+edit|Can you _ the video before Friday?|你能在周五之前剪辑这段视频吗？|Who can _ the text on the homepage?|谁能编辑首页的文字？
+access|Guests have free _ to the gym.|住客可以免费使用健身房。|Do all guests have _ to the pool?|所有住客都有权使用泳池吗？
+draft|This is just a rough _ of my speech.|这只是我演讲的草稿。|Could you read the _ of my letter?|你能读一下我这封信的草稿吗？
+review|The application is still under _.|这份申请仍在审核中。|The final plan needs one more _ before we sign it.|最终方案在签字前还得再审阅一次。
+reschedule|Could I _ my appointment for next week?|能把我的预约改到下周吗？|The storm forced us to _ our trip.|暴风雨迫使我们重新安排旅行时间。
+conflict|There's a scheduling _ between the two workshops.|两场工作坊在时间上有冲突。|There's a _ with my son's school event.|时间和儿子的学校活动冲突了。
+client|The _ asked for a second design.|客户要求再出一份设计。|I sent the revised proposal to the _.|我把修改后的提案发给了客户。
+available|Is your manager _ for a meeting today?|你的主管今天有空开会吗？|Will you be _ for a quick call this evening?|你今晚有空简短通个电话吗？
+work for|Does this plan _ both of you?|这个方案对你们两位都合适吗？|Would a different location _ your team?|换个地点对你们团队合适吗？
+update|Remember to _ your contact information.|记得更新你的联系方式。|We should _ the list before the event.|活动前我们应该更新一下名单。
+agenda|The first item on the _ is the budget.|议程上的第一项是预算。|Could you send the _ before our call?|能在通话前把议程发过来吗？
+afterward|We went for a walk and had coffee _.|我们去散了步，之后喝了咖啡。|Let's see the exhibition first and have lunch _.|咱们先看展，之后吃午餐。
+special|The lunch _ comes with soup.|午餐特供菜配有汤。|I'd like to try the chef's _.|我想尝尝主厨的特色菜。
+seafood|They sell frozen _ at this market.|这个市场卖冷冻海鲜。|Is there any _ in this soup?|这道汤里有海鲜吗？
+spicy|This curry is too _ for me.|这份咖喱对我来说太辣了。|The noodles are a little _ but delicious.|这碗面有点辣，不过很好吃。
+sauce|Stir the _ before you serve it.|把酱汁搅拌一下再上桌。|What kind of _ comes with the fish?|这道鱼配什么酱汁？
+on the side|I'd like the butter _, please.|黄油请另外盛放。|Can we get the dressing _ for both salads?|两份沙拉的调味汁都能另放吗？
+share|Can we _ a taxi to the airport?|我们能一起拼车去机场吗？|Shall we _ a plate of fries while we wait?|等餐时咱们分一盘薯条好吗？
+separately|The batteries are sold _.|电池是单独出售的。|My friend and I would like to be billed _.|我和朋友想分开结账。
+bill|Could you check the total on this _?|能核对一下这张账单上的总额吗？|We asked for the _ as soon as we finished eating.|我们一吃完就要了账单。
+exchange|Where can I _ this jacket?|我可以在哪里换这件外套？|Could we _ the blue bag for a red one?|我们能把蓝色的包换成红色的吗？
+sneakers|I wore my new _ to the park.|我穿了新运动鞋去公园。|Please leave your _ by the door.|请把运动鞋放在门边。
+tight|The sleeves are a little _.|这件衣服的袖子有点紧。|Is the strap too _ around your wrist?|这根带子在你手腕上是不是太紧了？
+size|I don't know my shoe _ here.|我不知道我的鞋在这里是几码。|Both sweaters are the same _.|两件毛衣尺码相同。
+pair|There's a _ of gloves on the chair.|椅子上有一副手套。|He bought a new _ of glasses yesterday.|他昨天配了一副新眼镜。
+try on|Where can I _ these jeans?|我可以在哪里试穿这条牛仔裤？|You should _ the hat before you buy it.|你买这顶帽子前应该先试戴。
+fit|My old jeans don't _ anymore.|我以前的牛仔裤已经不合身了。|Will these gloves _ a child?|这副手套孩子戴合适吗？
+refund|How long will the _ take?|退款需要多长时间？|The airline offered me a _ for my ticket.|航空公司提出把票款退给我。
+mail|We can _ the documents tomorrow.|我们明天可以把文件寄出去。|Did you _ the photos to Grandma?|你把照片寄给奶奶了吗？
+package|I left the _ at the front desk.|我把包裹留在前台了。|There was a small _ on our doorstep.|我们家门口有一个小包裹。
+scale|Can I use your kitchen _?|我能借用一下你的厨房秤吗？|The clerk checked the weight on a digital _.|职员用电子秤核对了重量。
+standard|We chose the _ service to save money.|我们为了省钱选择了普通服务。|What's the _ fee for a small box?|寄小箱子的标准费用是多少？
+delivery|The store charges five dollars for _.|商店收五美元配送费。|You can choose a _ time at checkout.|结账时可以选择配送时间。
+express|I'll pay for _ delivery.|我愿意付加急配送费。|We sent the contract by _ mail.|我们用特快专递寄出了合同。
+track|Use this link to _ the shipment.|用这个链接追踪货物运输情况。|This app lets you _ your food delivery.|这个应用可以查看外卖配送进度。
+tracking number|I can't find my _ anywhere.|我到处都找不到物流单号。|Enter the _ to see where the box is.|输入物流单号即可查看箱子到哪儿了。
+rent|Where can I _ a car near here?|这附近哪里可以租车？|They plan to _ a boat for the afternoon.|他们计划租条船用一下午。
+half a day|It took me _ to finish the report.|我用了半天才写完报告。|We spent _ exploring the old town.|我们花了半天逛老城区。
+helmet|My cycling _ is in the garage.|我的骑行头盔在车库里。|She chose a bright yellow _ for the trip.|她为这次旅行选了顶亮黄色的头盔。
+lock|I keep a spare _ in my bag.|我包里放着一把备用锁。|The shop sells a strong metal _.|这家店出售一种坚固的金属锁。
+free|Children under six get a _ ticket.|六岁以下的孩子能领一张免费票。|Breakfast is _ for hotel guests.|酒店住客可以免费吃早餐。
+return|I need to _ these books today.|我今天得把这些书还了。|When should we _ the keys to the owner?|我们什么时候把钥匙还给房主？
+bike path|There's a new _ by the river.|河边新修了一条自行车道。|This _ leads straight to the beach.|这条自行车道直通海滩。
+per hour|Parking is four dollars _.|停车费每小时四美元。|The boat travels at ten miles _.|这艘船每小时行驶十英里。
+nearby|We found a quiet hotel _.|我们在附近找到了一家安静的酒店。|I work downtown and usually have lunch _.|我在市中心上班，通常在附近吃午饭。
+go straight|Just _ for another minute.|再直走一分钟就好。|When you leave the station, _ for two blocks.|出站后一直向前走两个街区。
+block|We live on the same _.|我们住在同一个街区。|The museum takes up a whole city _.|这家博物馆占了整整一个城市街区。
+turn left|You'll need to _ at the next light.|下个红绿灯你得左转。|Take the stairs and _ at the top.|走楼梯上去，到顶后左转。
+corner|The library is just around the _.|拐过弯就是图书馆。|We met at the _ of Pine Street and First Avenue.|我们在松树街和第一大道的街角碰面了。
+cross|Let's _ the square together.|我们一起穿过广场吧。|We used a boat to _ the river.|我们坐船渡过了这条河。
+next to|May I sit _ you?|我可以坐在你旁边吗？|Put the vase _ the lamp, please.|请把花瓶放在台灯旁边。
+across from|She sat _ me at dinner.|晚饭时她坐在我对面。|There's a bus stop right _ our front gate.|我们家大门正对面有个公交站。
+position|She accepted a _ at a small company.|她接受了一家小公司的职位。|We're looking for someone to fill this _.|我们在找人填补这个职位。
+experience|This job requires no previous _.|这份工作不要求之前有相关经验。|The internship gave me practical _ in design.|这段实习让我获得了设计方面的实践经验。
+sales|She's joining the _ team next month.|她下个月要加入销售团队。|After college, he started a career in _.|大学毕业后，他开始从事销售工作。
+role|She took on a new _ in July.|她七月承担了新职责。|Could you describe your current _ in more detail?|能更详细地描述你目前的职责吗？
+responsible for|We were _ planning the event.|我们负责策划活动。|Each editor is _ one section of the magazine.|每位编辑负责杂志的一个栏目。
+example|That's a good _ of teamwork.|这是一个团队合作的好例子。|I used a real _ from my previous job.|我用了上一份工作中的一个真实例子。
+improve|I'm taking a course to _ my writing.|我在上课提高写作水平。|Small changes can _ the customer experience.|细微的改变可以改善客户体验。
+solve|Maybe we can _ this together.|也许我们能一起解决这件事。|They asked us to _ a puzzle during the interview.|他们让我们在面试中解一道谜题。
+on track|The team is _ to meet its goal.|团队有望按计划达成目标。|A short meeting helped us get back _.|一次短会帮助我们重新回到正轨。
+launch|They'll _ a new product next spring.|他们明年春天会推出一款新产品。|The team is ready to _ its first online course.|团队已准备好推出第一门在线课程。
+issue|Can we discuss this _ after lunch?|午饭后我们能讨论这个问题吗？|The main _ is a lack of time.|主要问题是时间不够。
+affect|A late delivery might _ production.|送货晚了可能会影响生产。|How does the new schedule _ your team?|新日程对你的团队有什么影响？
+deadline|They agreed to extend the _ by two days.|他们同意把截止日期延后两天。|Please confirm the _ for applications.|请确认申请截止日期。
+fix|We need someone to _ the printer.|我们需要有人来修打印机。|It took an hour to _ the problem with the sound.|解决声音问题花了一个小时。
+priority|Finishing the draft is my main _ today.|完成初稿是我今天的首要任务。|We made faster delivery a _ this year.|今年我们把加快配送列为优先事项。
+follow up|Let me _ with the hotel first.|让我先找酒店跟进一下。|I'll _ on your suggestion at our next meeting.|下次开会时我会跟进你的建议。
+first time|I tried surfing for the _ last year.|去年我第一次尝试冲浪。|Do you remember the _ we met?|你还记得我们第一次见面吗？
+move|Did they _ into the new apartment?|他们搬进新公寓了吗？|I'd like to _ closer to my parents.|我想搬到离父母近一点的地方。
+neighborhood|We have a great park in our _.|我们社区有个很棒的公园。|The whole _ came to the street party.|整个社区的人都来参加街头聚会了。
+neighbor|A _ helped us carry the boxes.|一位邻居帮我们搬了箱子。|I borrowed a ladder from the _ upstairs.|我向楼上的邻居借了一把梯子。
+invite|Did you _ Leo to join us?|你邀请里奥加入我们了吗？|We usually _ our neighbors over for tea.|我们经常邀请邻居来家里喝茶。
+together|Let's take a photo _.|我们一起拍张照吧。|The family gets _ every summer.|这家人每年夏天都会聚在一起。
+hiking|I bought a pair of _ boots.|我买了一双徒步靴。|This area is great for _ in the fall.|这片地区秋天很适合徒步。
+keep in touch|It's easy to _ by email.|通过电子邮件保持联系很方便。|I hope we can _ when you move away.|希望你搬走后我们还能保持联系。
+get into|I'd love to _ gardening.|我很想开始尝试园艺。|What made you _ jazz in the first place?|一开始是什么让你喜欢上爵士乐的？
+painting|I signed up for a _ class.|我报了一个绘画班。|My aunt took up oil _ last year.|我姑姑去年开始学画油画。
+for fun|What do you do _ after work?|你下班后做什么消遣？|We entered the contest _ and ended up winning.|我们为了好玩参加了比赛，结果赢了。
+outdoors|Let's eat _ while it's sunny.|趁着阳光好，我们在户外吃吧。|The children spent the entire afternoon _.|孩子们整个下午都在户外。
+sketch|She likes to _ people on the train.|她喜欢在火车上画人物速写。|Let me _ the layout on this paper.|我来把布局草图画在这张纸上。
+join|He's going to _ the art club.|他打算加入美术社。|Will your sister _ us for dinner?|你妹妹会和我们一起吃晚饭吗？
+supplies|I keep my painting _ in a box.|我把绘画用品放在一个盒子里。|The office ordered more cleaning _.|办公室又订购了一批清洁用品。
+spare|Keep a _ key in your bag.|在包里放一把备用钥匙。|Do you have a _ ticket for tonight?|你有今晚多余的票吗？
+feel like|Do you _ a cup of tea?|你想来杯茶吗？|I don't _ cooking after such a long day.|忙了这么久，我不想做饭了。
+comedy|We saw a romantic _ last night.|昨晚我们看了一部爱情喜剧。|The festival opened with a French _.|电影节以一部法国喜剧片开场。
+show|We caught the last _ of the day.|我们赶上了当天最后一场电影。|What time does the afternoon _ end?|下午场几点结束？
+sold out|All the window seats are _.|所有靠窗的座位都卖完了。|The limited edition was _ by noon.|限量版到中午就售罄了。
+row|The front _ is still empty.|第一排还是空的。|I found two seats in the same _.|我找到了同一排的两个座位。
+book|We need to _ a room for the night.|我们需要订一间房住一晚。|Let's _ a table by the window.|我们订个靠窗的位子吧。
+entrance|Where's the _ to the museum?|博物馆的入口在哪里？|A long line formed outside the park _.|公园入口外排起了长队。
+popcorn|We shared a large tub of _.|我们分着吃了一大桶爆米花。|The kitchen smelled like fresh _.|厨房里有股刚做好的爆米花香味。
+court|See you on the basketball _.|篮球场上见。|There's an indoor _ behind the gym.|体育馆后面有个室内球场。
+come along|Feel free to _ if you're interested.|你要是有兴趣，欢迎一起来。|Would your brother like to _ with us?|你哥哥想和我们一起去吗？
+beginner|Even a _ can play this game.|连新手也能玩这个游戏。|As a _, I needed a lot of practice.|作为初学者，我需要大量练习。
+practice|I need to _ speaking English.|我需要练习说英语。|How often do you _ the piano?|你多久练一次钢琴？
+match|Did you watch the tennis _ last night?|你昨晚看网球比赛了吗？|Rain stopped the _ in the second set.|比赛在第二盘因雨中断了。
+borrow|May I _ your pen for a minute?|能借你的笔用一下吗？|You can _ books from the school library.|你可以从学校图书馆借书。
+racket|She bought a new tennis _ yesterday.|她昨天买了一把新网球拍。|Hold the _ with both hands.|用双手握住球拍。
+warm up|The players are ready to _.|球员们准备好热身了。|We usually _ with a short walk.|我们通常先走一小段路热身。
+come over|Can your friends _ after school?|你的朋友放学后能过来玩吗？|What time should I _ to help with dinner?|我几点过去帮忙准备晚饭合适？
+bring|Please _ your ticket with you.|请带上你的票。|Could you _ an extra chair into the kitchen?|你能多搬一把椅子到厨房来吗？
+salad|We had soup and _ for lunch.|我们午餐喝了汤，吃了沙拉。|There are strawberries in this fruit _.|这份水果沙拉里有草莓。
+vegetarian|My brother has been _ for years.|我哥哥吃素很多年了。|We ordered two _ pizzas for the guests.|我们为客人订了两个素食披萨。
+guest|Each _ got a small gift.|每位宾客都收到了一份小礼物。|We set a place for one more _.|我们又为一位客人摆好了一套餐具。
+leave out|We can _ the sugar this time.|这次我们可以不放糖。|Which ingredient did you _ of the recipe?|这个食谱里你省去了哪种原料？
+homemade|She brought some _ cookies.|她带来了一些自己烤的饼干。|The café is known for its _ jam.|这家咖啡馆以自制果酱闻名。
+dressing|I made a lemon _ for the salad.|我为沙拉调了柠檬味的沙拉汁。|Add a little more _ before serving.|端上桌前再加一点沙拉酱。
+throw a party|They want to _ for their parents.|他们想为父母办一场聚会。|We're planning to _ when the project ends.|项目结束时我们打算办个派对。
+surprise|I have a little _ for you.|我有个小惊喜给你。|Seeing everyone there was such a _!|看到大家都在场，真是个惊喜！
+send out|We need to _ the new schedule.|我们得把新日程发出去。|When should we _ the party details?|我们应该什么时候把聚会详情发出去？
+invitation|The address is on the _.|地址在邀请函上。|She accepted an _ to the opening dinner.|她接受了出席开幕晚宴的邀请。
+secret|I told her a little _.|我告诉了她一个小秘密。|The trip was a _ until his birthday.|这次旅行直到他生日那天才揭晓，一直是个秘密。
+take care of|Let me _ the booking.|预订的事让我来办。|Who will _ the decorations while we're away?|我们不在的时候谁负责布置？
+candle|She blew out the last _.|她吹灭了最后一支蜡烛。|A single _ stood in the center of the table.|桌子正中央放着一支蜡烛。
+decorate|We can _ the cake with strawberries.|我们可以用草莓装饰蛋糕。|They used paper stars to _ the windows.|他们用纸星星装饰窗户。
